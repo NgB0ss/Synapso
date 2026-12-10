@@ -100,10 +100,11 @@ Note: API - не монолит, либо один компонент с про�
 ![[Pasted image 20261210164011.png]]
 
 
-### Modules
+### Modules (without dependency)
 Modules to every component:
-1. Command dispatcher:
-2. Presentetor notes:
+1. Command dispatcher (router sinchrone/asinchrone):
+	1. Command dispatcher 
+2. Presentetor notes (have shared data with vault node):
 	1. Presentator `<abstraction>`
 		1. Presentator `.md`
 		2. Presentator video
@@ -122,31 +123,42 @@ Modules to every component:
 	2. Transcriptor audio
 6. Transcriptions audio/video notes engine:
 	1. Transcriptor engine
-7. Vault notes:
+7. Vault notes (have shared data types with presentator):
 	1. Vault notes
 8. Vault references && quote:
-	1. Vault references && quote
+	1. Vault references && quote, , inheritance graph compiler `<interface>`
 9. Vault transcriptions:
 	1. Vault transcriptions
 10. Graph compiler:
-	1. 
+	1. Graph compiler
+	2. Graph compiler `<interface>`
 11. Parser:
 	1. Parser
-	2. Parser - interface
+	2. Parser `<interface>`
 12. Output:
 	1. Android output
+		1. Graph output
+		2. Text output
 	2. Linux output
+		1. Graph output
+		2. Text output
 	3. Windows output (MVP)
+		1. Graph output 
+		2. Text output
 13. Controller input:
-	1. Android input
-	2. Linux input
-	3. Windows input (MVP)
+	1. Android input, inheritance parser `<interface>`
+	2. Linux input, inheritance parser `<interface>`
+	3. Windows input (MVP), inheritance parser `<interface>`
 14. API:
 15. Message buss:
-	1. Message buss
+	1. Message buss (MVP)
 16. Input facade:
 	1. Input facade (MVP)
+
+### Modules dependency
 
 
 ---
 ## Design
+
+---
