@@ -72,29 +72,80 @@
 
 `Note: думаю буду пользоваться MVC`
 #### Какие вообще будут компоненты (плоский список)
-1.  Компонент транскрипции видео/аудио заметок
-2. Компонент интерпретации той или иной заметки (presentator, abstraction)
-3. Компонент построения зависимостей между заметками (pesentator)
-4.  Компонент пользовательского интерфейса
+1. Command dispatcher
+2. Presentetor notes
+3. Presentator references
+4. Plugins checker && Apply
+5. Transcriptions audio/video notes
+6. Transcriptions audio/video notes engine
+7. Vault notes 
+8. Vault references && quote
+9. Vault transcriptions
+10. Graph compiler
+11. Parser 
+12. Output
 	1. Модуль вывода графических связей (ссылки + цитаты, after presentator)
 		1. Модули - На каждом типе устройства (телефон/пк + возможно Linux/Wndws/Anroid)
 	2. Модуль вывода той или иной заметки (view, after presentator)
 		1. Модули - На каждой ОП (Andoid, Linux/Windows)
-5. Компонент - контроллер (input)
+13. Controller input
 	1. Модули - на каждой ОП (Android, Linux/Wndws)
-6. Компонент парсер событий
-7. Компонент исполнитель событий
-8. Компонент плагинов (слежка за жизнью, подключение, обновление, отключение, контроллер)
-9. Компонент API ( вытаскиваю эндпоинты и классы с функциями через которые пользователь сможет взаимодействовать с synapso )
-10. Компонент хранилища заметок 
-11. Компонент хранилища цитат и ссылок (разделен с 10 из-за разного времени жизни)
+14. API
+15. Message buss
+16. Input facade
 ```
 Note: API - не монолит, либо один компонент с проверкой прав, либо два разных фассада.
 ```
 #### Как они будут между собой связаны (+ архитектурные границы)
+![[Pasted image 20261210164011.png]]
+
 
 ### Modules
-
+Modules to every component:
+1. Command dispatcher:
+2. Presentetor notes:
+	1. Presentator `<abstraction>`
+		1. Presentator `.md`
+		2. Presentator video
+		3. Presentator audio
+		4. Presentator code
+		5. Presentator chat files
+3. Presentator references:
+	1. Presentator references & quote
+4. Plugins checker && Apply:
+	1. Plugins checker rights
+	2. Plugins check new version
+	3. Plugins downloader
+	4. Plugin applier
+5. Transcriptions audio/video notes:
+	1. Getter audio from video
+	2. Transcriptor audio
+6. Transcriptions audio/video notes engine:
+	1. Transcriptor engine
+7. Vault notes:
+	1. Vault notes
+8. Vault references && quote:
+	1. Vault references && quote
+9. Vault transcriptions:
+	1. Vault transcriptions
+10. Graph compiler:
+	1. 
+11. Parser:
+	1. Parser
+	2. Parser - interface
+12. Output:
+	1. Android output
+	2. Linux output
+	3. Windows output (MVP)
+13. Controller input:
+	1. Android input
+	2. Linux input
+	3. Windows input (MVP)
+14. API:
+15. Message buss:
+	1. Message buss
+16. Input facade:
+	1. Input facade (MVP)
 
 
 ---
