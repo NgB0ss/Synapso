@@ -73,26 +73,28 @@
 `Note: думаю буду пользоваться MVC`
 #### Какие вообще будут компоненты (плоский список)
 1. Command dispatcher
-2. Presentetor notes
-3. Presentator references
-4. Plugins checker && Apply
-5. Transcriptions audio/video notes
-6. Transcriptions audio/video notes engine
-7. Vault notes 
-8. Vault references && quote
-9. Vault transcriptions
-10. Graph compiler
-11. Parser 
-12. Output
+2. Handler synchronization events
+3. Presentetor notes
+4. Presentator references
+5. Plugins checker && Apply
+6. Transcriptions audio/video notes
+7. Transcriptions audio/video notes engine
+8. Vault notes 
+9. Vault references && quote
+10. Vault plugins
+11. Vault transcriptions
+12. Graph compiler
+13. Parser 
+14. Output
 	1. Модуль вывода графических связей (ссылки + цитаты, after presentator)
 		1. Модули - На каждом типе устройства (телефон/пк + возможно Linux/Wndws/Anroid)
 	2. Модуль вывода той или иной заметки (view, after presentator)
 		1. Модули - На каждой ОП (Andoid, Linux/Windows)
-13. Controller input
+15. Controller input
 	1. Модули - на каждой ОП (Android, Linux/Wndws)
-14. API
-15. Message buss
-16. Input facade
+16. API
+17. Message buss
+18. Input facade
 ```
 Note: API - не монолит, либо один компонент с проверкой прав, либо два разных фассада.
 ```
@@ -104,58 +106,65 @@ Note: API - не монолит, либо один компонент с про�
 Modules to every component:
 1. Command dispatcher (router sinchrone/asinchrone):
 	1. Command dispatcher 
-2. Presentetor notes (have shared data with vault node):
-	1. Presentator `<interface>`, inheritance `<abstraction>`
-	2. Presentator `<abstraction>`
+2. Handler synchronization events
+	1. Command handler `<abstraction>`
+		1. `CreateNoteHandler`, inheritance `<abstraction>`
+		2. `UpdateNoteHandler`, inheritance `<abstraction>
+		3. `DeleteNoteHandler`, inheritance `<abstraction>
+		4. ....
+3. Presentetor notes (have shared data with vault node):
+	1. Presentator `<abstraction>`
 		1. Presentator `.md`
 		2. Presentator video
 		3. Presentator audio
 		4. Presentator code
 		5. Presentator chat files
-3. Presentator references:
+4. Presentator references:
 	1. Presentator references & quote
-4. Plugins checker && Apply:
+5. Plugins checker && Apply:
 	1. Plugin `<abstraction>`
 		1. Plugins checker rights
 		2. Plugins check new version
 		3. Plugins downloader
 		4. Plugin applier
-5. Transcriptions audio/video notes:
+6. Transcriptions audio/video notes:
 	1. Getter audio from video
 	2. Transcriptor audio
-6. Transcriptions audio/video notes engine:
+7. Transcriptions audio/video notes engine:
 	1. Transcriptor engine
-7. Vault notes (have shared data types with presentator):
+8. Vault notes (have shared data types with presentator):
 	1. Vault notes
-8. Vault references && quote:
+9. Vault references && quote:
 	1. Vault references && quote, , inheritance graph compiler `<interface>`
-9. Vault transcriptions:
+10. Vault plugins
+	1. Vault plugins, inheritance plugin `<abstraction>` from plugin checker
+11. Vault transcriptions:
 	1. Vault transcriptions
-10. Graph compiler:
+12. Graph compiler:
 	1. Graph compiler
 	2. Graph compiler `<interface>`
-11. Parser:
+13. Parser:
 	1. Parser
 	2. Parser `<interface>`
-12. Output:
-	1. Output `<abstraction>`, inheritance presentator node `<interface>`, know about plugin applier:
-		1. Graph output `<abstraction>`
-		2. Text output `<abstraction>`
+14. Output:
+	1. Output  `<interface>` , use presentator node `<interface>`, use plugin applier:
+		1. Graph output `<abstraction>`, realise `<interface>`
+		2. Text output `<abstraction>`, realise `<interface>`
 			1. Android output, inheritance `<abstraction>`
 			2. Linux output, inheritance `<abstraction>`
 			3. Windows output (MVP), inheritance `<abstraction>`
-13. Controller input:
+15. Controller input:
 	1. Input `<abstraction>`, inheritance parser `<interface>`
 		1. Android input, inheritance `<abstraction>`
 		2. Linux input, inheritance `<abstraction>`
 		3. Windows input (MVP), inheritance `<abstraction>`
-14. API:
+16. API:
 	1. Authorization module, inheritance plugin checker `<interface>`
 	2. Read module
 	3. Send command module (plugin cant write in vault (read-only to plugin))
-15. Message buss:
+17. Message buss:
 	1. Message buss (MVP)
-16. Input facade:
+18. Input facade:
 	1. Input facade (MVP)
 
 ### Modules dependency
