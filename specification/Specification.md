@@ -97,7 +97,7 @@
 Note: API - не монолит, либо один компонент с проверкой прав, либо два разных фассада.
 ```
 #### Как они будут между собой связаны (+ архитектурные границы)
-![[Pasted image 20261210164011.png]]
+![[Pasted image 20261211173155.png]]
 
 
 ### Modules (without dependency)
@@ -105,7 +105,8 @@ Modules to every component:
 1. Command dispatcher (router sinchrone/asinchrone):
 	1. Command dispatcher 
 2. Presentetor notes (have shared data with vault node):
-	1. Presentator `<abstraction>`
+	1. Presentator `<interface>`, inheritance `<abstraction>`
+	2. Presentator `<abstraction>`
 		1. Presentator `.md`
 		2. Presentator video
 		3. Presentator audio
@@ -114,10 +115,11 @@ Modules to every component:
 3. Presentator references:
 	1. Presentator references & quote
 4. Plugins checker && Apply:
-	1. Plugins checker rights
-	2. Plugins check new version
-	3. Plugins downloader
-	4. Plugin applier
+	1. Plugin `<abstraction>`
+		1. Plugins checker rights
+		2. Plugins check new version
+		3. Plugins downloader
+		4. Plugin applier
 5. Transcriptions audio/video notes:
 	1. Getter audio from video
 	2. Transcriptor audio
@@ -136,20 +138,21 @@ Modules to every component:
 	1. Parser
 	2. Parser `<interface>`
 12. Output:
-	1. Android output
-		1. Graph output
-		2. Text output
-	2. Linux output
-		1. Graph output
-		2. Text output
-	3. Windows output (MVP)
-		1. Graph output 
-		2. Text output
+	1. Output `<abstraction>`, inheritance presentator node `<interface>`, know about plugin applier:
+		1. Graph output `<abstraction>`
+		2. Text output `<abstraction>`
+			1. Android output, inheritance `<abstraction>`
+			2. Linux output, inheritance `<abstraction>`
+			3. Windows output (MVP), inheritance `<abstraction>`
 13. Controller input:
-	1. Android input, inheritance parser `<interface>`
-	2. Linux input, inheritance parser `<interface>`
-	3. Windows input (MVP), inheritance parser `<interface>`
+	1. Input `<abstraction>`, inheritance parser `<interface>`
+		1. Android input, inheritance `<abstraction>`
+		2. Linux input, inheritance `<abstraction>`
+		3. Windows input (MVP), inheritance `<abstraction>`
 14. API:
+	1. Authorization module, inheritance plugin checker `<interface>`
+	2. Read module
+	3. Send command module (plugin cant write in vault (read-only to plugin))
 15. Message buss:
 	1. Message buss (MVP)
 16. Input facade:
