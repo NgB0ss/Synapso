@@ -5,33 +5,30 @@ src\
     controllers\
       input_def.h <- inheritance parser interface
       def_input\
-        mp3_input_def.h
-        mp4_input_def.h
-        md_input_def.h
-        code_input_def.h
-        json_input_def.h
+        input.h
+        input_note.cpp
+        input_graphics.cpp
       android\
-        anrd_mp3_input_def.h
-        anrd_mp4_input_def.h
-        anrd_md_input_def.h
-        anrd_code_input_def.h
-        anrd_json_input_def.h
+        android_input.h
+        android_input_note.cpp
+        android_input_graphics.cpp
       linux\
-        linx_mp3_input_def.h
-        linx_mp4_input_def.h
-        linx_md_input_def.h
-        linx_code_input_def.h
-        linx_json_input_def.h
+        linux_input.h
+        linux_input_note.cpp
+        linux_input_graphics.cpp
       windows\  (MVP)
-        wind_mp3_input_def.h
-        wind_mp4_input_def.h
-        wind_md_input_def.h
-        wind_code_input_def.h
-        wind_json_input_def.h
+        windows_input.h
+        windows_input_note.cpp
+        windows_input_graphics.cpp
     parser\
       parser_interface.h
       parser.h
       parser.cpp
+      parsers_realization\
+        mp3_parser_realization.cpp <- realization interface of parser notes
+        mp4_parser_ralization.cpp
+        md_parser_realization.cpp
+        ...
   
   application_layer\
     command_dispatcher.h

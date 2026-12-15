@@ -74,35 +74,41 @@
 #### Какие вообще будут компоненты (плоский список)
 1. Command dispatcher
 2. Handler synchronization events
-3. Presentetor notes
-4. Presentator references
-5. Plugins checker && Apply
-6. Transcriptions audio/video notes
-7. Transcriptions audio/video notes engine
-8. Vault notes 
-9. Vault references && quote
-10. Vault plugins
-11. Vault transcriptions
-12. Graph compiler
-13. Parser 
-14. Output
+3. TYPES DOMAIN (New, havent in UML)
+4. Presentetor notes
+5. Presentator references
+6. Plugins checker && Apply
+7. Transcriptions audio/video notes
+8. Transcriptions audio/video notes engine
+9. Vault notes 
+10. Vault references && quote
+11. Vault plugins
+12. Vault transcriptions
+13. Graph compiler
+14. Parser 
+15. Output
 	1. Модуль вывода графических связей (ссылки + цитаты, after presentator)
 		1. Модули - На каждом типе устройства (телефон/пк + возможно Linux/Wndws/Anroid)
 	2. Модуль вывода той или иной заметки (view, after presentator)
 		1. Модули - На каждой ОП (Andoid, Linux/Windows)
-15. Controller input
+16. Controller input
 	1. Модули - на каждой ОП (Android, Linux/Wndws)
-16. API
-17. Message buss
-18. Input facade
+17. API
+18. Message buss
+19. Input facade
 ```
 Note: API - не монолит, либо один компонент с проверкой прав, либо два разных фассада.
 ```
 #### Как они будут между собой связаны (+ архитектурные границы)
 ![[Pasted image 20261211173155.png]]
+After remake:
+- Parser зависит от types domain (использует)
+- Presentator зависит от types domain (использует)
+- Vault node зависит от types domain ( использует )
+Важно, что types domain находится в слое бизнес логики
 
 
-### Modules (without dependency)
+### Modules 
 Modules to every component:
 1. Command dispatcher (router sinchrone/asinchrone):
 	1. Command dispatcher 
@@ -112,59 +118,63 @@ Modules to every component:
 		2. `UpdateNoteHandler`, inheritance `<abstraction>
 		3. `DeleteNoteHandler`, inheritance `<abstraction>
 		4. ....
-3. Presentetor notes (have shared data with vault node):
+3. TYPES DOMAIN (New, havent in UML)
+	1. Types registrator
+	2. Pool of types
+4. Presentetor notes (have shared data with vault node):
 	1. Presentator `<abstraction>`
 		1. Presentator `.md`
 		2. Presentator video
 		3. Presentator audio
 		4. Presentator code
 		5. Presentator chat files
-4. Presentator references:
+5. Presentator references:
 	1. Presentator references & quote
-5. Plugins checker && Apply:
+6. Plugins checker && Apply:
 	1. Plugin `<abstraction>`
 		1. Plugins checker rights
 		2. Plugins check new version
 		3. Plugins downloader
 		4. Plugin applier
-6. Transcriptions audio/video notes:
+7. Transcriptions audio/video notes:
 	1. Getter audio from video
 	2. Transcriptor audio
-7. Transcriptions audio/video notes engine:
+8. Transcriptions audio/video notes engine:
 	1. Transcriptor engine
-8. Vault notes (have shared data types with presentator):
+9. Vault notes (have shared data types with presentator):
 	1. Vault notes
-9. Vault references && quote:
+10. Vault references && quote:
 	1. Vault references && quote, , inheritance graph compiler `<interface>`
-10. Vault plugins
-	1. Vault plugins, inheritance plugin `<abstraction>` from plugin checker
-11. Vault transcriptions:
+11. Vault plugins
+	1. Vault plugins, use plugin `<abstraction>` from plugin checker
+12. Vault transcriptions:
 	1. Vault transcriptions
-12. Graph compiler:
+13. Graph compiler:
 	1. Graph compiler
 	2. Graph compiler `<interface>`
-13. Parser:
+14. Parser:
 	1. Parser
 	2. Parser `<interface>`
-14. Output:
+	3. Realization parser interface of types notes
+15. Output:
 	1. Output  `<interface>` , use presentator node `<interface>`, use plugin applier:
 		1. Graph output `<abstraction>`, realise `<interface>`
 		2. Text output `<abstraction>`, realise `<interface>`
 			1. Android output, inheritance `<abstraction>`
 			2. Linux output, inheritance `<abstraction>`
 			3. Windows output (MVP), inheritance `<abstraction>`
-15. Controller input:
-	1. Input `<abstraction>`, inheritance parser `<interface>`
+16. Controller input:
+	1. Input `<abstraction>`
 		1. Android input, inheritance `<abstraction>`
 		2. Linux input, inheritance `<abstraction>`
 		3. Windows input (MVP), inheritance `<abstraction>`
-16. API:
-	1. Authorization module, inheritance plugin checker `<interface>`
+17. API:
+	1. Authorization module, use plugin checker `<interface>`
 	2. Read module
 	3. Send command module (plugin cant write in vault (read-only to plugin))
-17. Message buss:
+18. Message buss:
 	1. Message buss (MVP)
-18. Input facade:
+19. Input facade:
 	1. Input facade (MVP)
 
 ```
@@ -176,8 +186,5 @@ Modules to every component:
 ### Modules dependency
 ![[Pasted image 20261213141209.png]]
 
-
----
-## Design
 
 ---
