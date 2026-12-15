@@ -3,7 +3,6 @@ src\
   input\
     input_facade.cpp <- use parser, and controllers, send values to cmd dispatcher
     controllers\
-      input_def.h <- inheritance parser interface
       def_input\
         input.h
         input_note.cpp
@@ -26,7 +25,7 @@ src\
       parser.cpp
       parsers_realization\
         mp3_parser_realization.cpp <- realization interface of parser notes
-        mp4_parser_ralization.cpp
+        mp4_parser_realization.cpp
         md_parser_realization.cpp
         ...
   
@@ -35,7 +34,7 @@ src\
     command_dispatcher.cpp
   
   core\
-    hadlers_sync_command\
+    handlers_sync_command\
       self_reg\
         command_pool.h
         command_registry.h
@@ -46,7 +45,7 @@ src\
     types\
       types_pool.h
       type_registry.h
-      type_regisrty.cpp
+      type_registry.cpp
 	message_bus\
 	  message_bus.h
 	  message_bus.cpp
@@ -69,43 +68,49 @@ src\
   vaults\
     def_vault_gateway.h
 	vault_transcriptions\
-	  transcs_vault_gateway.h
-	  transcs_vault_gateway.cpp
+	  transcriptions_vault_gateway.h
+	  transcriptions_vault_gateway.cpp
 	vault_plugins\
 	  plugins_vault_gateway.h
 	  plugins_vault_gateway.cpp
 	vault_notes\
-	  nots_vault_gateway.h
-	  nots_vault_gateway.cpp
+	  notes_vault_gateway.h
+	  notes_vault_gateway.cpp
 	vault_references\
-	  refs_vault_gateway.h
-	  refs_vault_gateway.cpp
+	  reference_vault_gateway.h
+	  reference_vault_gateway.cpp
     
-  output\
+  view\
     presentetor_node\
-	    presentator_def.h <- def contract (<interface>)
-	    presentator_md.h
-	    presentator_code.h
-	    presentator_mp3.h (audio tupe)
-	    presentator_mp4.h (video type)
-	    ... <- other types of node presenter
+	    realization_presentators_to_types\
+	      presentator_md.cpp
+	      presentator_code.cpp
+	      presentator_mp3.cpp (audio type)
+	      presentator_mp4.cpp (video type)
+	      ... <- other types of note presenter
     presentator_reference\
-	    presentrator_ref.h
+	    presentator_ref.h
 	    presentator_ref.cpp
     output\
       output_graph_def.h <- def contract to graph output(<interface>)
       output_text_def.h <- def contract to text output(<interface>)
       android\
 	    output_graph_andr.h
+	    output_graph_andr.cpp
 	    output_text_andr.h
+	    output_text_andr.cpp
       linux\
         output_graph_linx.h
+        output_graph_linx.cpp
         output_text_linx.h
+        output_text_linx.cpp
       windows\
         output_graph_wind.h
+        output_graph_wind.cpp
         output_text_wind.h
+        output_text_wind.cpp
   main.cpp <- init system, and start process
 ```
 
 Заметка: нужно решить, куда подключать сторонний движок по парсу аудио, но точно не в ядро, ибо тогда это будет программа-микроконтроллер.
-Заметки - стоит вернуться к компонентам и модулям и продумать зависимости от пула типов заметок, дабы потом не писать костыли в коде.
+Заметки: что там по поводу API и эндпоинтов.
