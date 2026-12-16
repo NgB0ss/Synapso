@@ -32,6 +32,22 @@ src\
   application_layer\
     command_dispatcher.h
     command_dispatcher.cpp
+
+  audio_parser_engine\
+    include_audio_parser.h <- here, include someone parser audio engine
+    audio_parser_interface.cpp <- realization interface of vieo/audion tr-tor
+    
+  API\  (After make MVP version, i think)
+    rights_checker.h
+    rights_checker.cpp
+    plugins_module\
+      synapso_API.h <- consalidation of API header file
+      synapso_read.h
+      synapso_read.cpp
+      synapso_send_command.h
+      synapso_send_command.cpp
+    
+    
   
   core\
     handlers_sync_command\
