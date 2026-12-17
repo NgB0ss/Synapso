@@ -59,9 +59,14 @@ src\
       note_delete.cpp
       ...
     types\
-      types_pool.h
-      type_registry.h
-      type_registry.cpp
+      self_registration\
+        types_pool.h
+        type_registry.h
+        type_registry.cpp
+      default.cpp
+      md.cpp
+      code.cpp
+      ...
 	message_bus\
 	  message_bus.h
 	  message_bus.cpp

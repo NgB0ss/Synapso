@@ -13,5 +13,384 @@
       <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
       <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
     </Filter>
+    <Filter Include="Source Files\Core">
+      <UniqueIdentifier>{dc835105-8d72-4cc7-a83b-a552274c25c9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Input">
+      <UniqueIdentifier>{1579ad30-c6d7-4973-8259-c4ae4771211d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\View">
+      <UniqueIdentifier>{85f69cb2-2f67-4315-a168-71d9ae59dfbc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Application layer">
+      <UniqueIdentifier>{abbfe126-b17c-48fc-b783-e7b54d77c67a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Vaults">
+      <UniqueIdentifier>{0b82b39d-a26b-470d-aadf-0ab2ee3ded39}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Audio parser engine">
+      <UniqueIdentifier>{91da034f-8c61-4cc3-99e2-cd05cf63f8c8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\API">
+      <UniqueIdentifier>{368342ff-6b56-4fb8-a8e4-965d42fd7227}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\View\Output">
+      <UniqueIdentifier>{8761026d-0f57-4890-a7a4-191977071b29}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\View\Output\Android">
+      <UniqueIdentifier>{5aa6894d-234d-44c3-83ea-3c6235d1f88a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\View\Output\Linux">
+      <UniqueIdentifier>{b9b57eb7-0a22-46df-bf8a-78ffe769e12b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\View\Output\Windows">
+      <UniqueIdentifier>{633af078-d724-493e-94e9-10be2b7f3e54}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\View\Presentator notes">
+      <UniqueIdentifier>{f80e1683-2360-48fd-b03f-a68a61bf11d2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\View\Presentator references">
+      <UniqueIdentifier>{31979fc8-6e81-4bea-a3eb-af67397f4402}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\View\Presentator notes\Presentator realizations">
+      <UniqueIdentifier>{637285b1-2c50-4e09-a203-7cf0f324b905}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Vaults\Vault notes">
+      <UniqueIdentifier>{37566edc-8bbb-4aa1-a262-d68a6afa08d4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Vaults\Vault transcriptions">
+      <UniqueIdentifier>{3edb53eb-57fd-467e-86b9-48c3db37f0d7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Vaults\Vault references">
+      <UniqueIdentifier>{f4bdeff2-3918-4645-814a-2567050cf706}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Vaults\Vault plugins">
+      <UniqueIdentifier>{c8feb07e-3ada-4b87-9630-75669c4c01aa}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\API\Plugins module">
+      <UniqueIdentifier>{10a35f88-17d6-4811-abfb-80b3e9eb11d5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Input\Controllers">
+      <UniqueIdentifier>{e3634d88-a996-4964-911e-0303a89eafd7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Input\Controllers\Android">
+      <UniqueIdentifier>{b36b3be9-3622-4b43-9fb2-794883c1d798}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Input\Controllers\Linux">
+      <UniqueIdentifier>{5538f922-b508-4334-9e83-5bac8df354f3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Input\Controllers\Windows">
+      <UniqueIdentifier>{509343be-e550-4ddc-8be6-f64d5ae06f77}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Input\Controllers\Default input">
+      <UniqueIdentifier>{1d9f2b85-21eb-46e5-b620-d01db4e58d57}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Input\Parser">
+      <UniqueIdentifier>{7187261c-52d2-4286-92e3-1e1fda63f7f8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Input\Parser\Parser realizations">
+      <UniqueIdentifier>{791f0a4f-c3d7-4faa-a062-b6a84ee64d21}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Core\Graph compiler">
+      <UniqueIdentifier>{1b7e632d-6e9f-43c9-bac0-faac33bd1282}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Core\Message bus">
+      <UniqueIdentifier>{9948c434-d463-4ebb-b36b-fd4743ad8ab3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Core\Plugins executor">
+      <UniqueIdentifier>{059c010e-e41e-4da8-a1b3-645de6a6a346}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Core\Video audio transcriptions">
+      <UniqueIdentifier>{9e15628b-875e-4289-a3f5-8f87bbe28715}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Core\Handler synchronized command">
+      <UniqueIdentifier>{9c7c334a-b81e-4ef5-98bf-b326e653c4d6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Core\Handler synchronized command\Self registration command">
+      <UniqueIdentifier>{3fa4fe5d-b2dc-4afd-b5cd-1c558fd06a57}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Core\Types domain">
+      <UniqueIdentifier>{b45fd58a-b51b-4196-ba26-95592046ee94}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Core\Types domain\Self registration">
+      <UniqueIdentifier>{c0d199b1-27e2-426c-889a-ca9488685e76}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\view\output\android\android_text_output.cpp">
+      <Filter>Source Files\View\Output\Android</Filter>
+    </ClCompile>
+    <ClCompile Include="src\view\output\android\android_graph_output.cpp">
+      <Filter>Source Files\View\Output\Android</Filter>
+    </ClCompile>
+    <ClCompile Include="src\view\output\linux\linux_graph_output.cpp">
+      <Filter>Source Files\View\Output\Linux</Filter>
+    </ClCompile>
+    <ClCompile Include="src\view\output\linux\linux_text_output.cpp">
+      <Filter>Source Files\View\Output\Linux</Filter>
+    </ClCompile>
+    <ClCompile Include="src\view\output\windows\windows_graph_output.cpp">
+      <Filter>Source Files\View\Output\Windows</Filter>
+    </ClCompile>
+    <ClCompile Include="src\view\output\windows\windows_text_output.cpp">
+      <Filter>Source Files\View\Output\Windows</Filter>
+    </ClCompile>
+    <ClCompile Include="src\view\presentator_reference\presentator_references.cpp">
+      <Filter>Source Files\View\Presentator references</Filter>
+    </ClCompile>
+    <ClCompile Include="src\view\presentator_note\presentator_realizations\presentator_code.cpp">
+      <Filter>Source Files\View\Presentator notes\Presentator realizations</Filter>
+    </ClCompile>
+    <ClCompile Include="src\view\presentator_note\presentator_realizations\presentator_md.cpp">
+      <Filter>Source Files\View\Presentator notes\Presentator realizations</Filter>
+    </ClCompile>
+    <ClCompile Include="src\view\presentator_note\presentator_realizations\presentator_mp3.cpp">
+      <Filter>Source Files\View\Presentator notes\Presentator realizations</Filter>
+    </ClCompile>
+    <ClCompile Include="src\view\presentator_note\presentator_realizations\presentator_mp4.cpp">
+      <Filter>Source Files\View\Presentator notes\Presentator realizations</Filter>
+    </ClCompile>
+    <ClCompile Include="src\vaults\vault_plugins\plugins_vaults_gateway.cpp">
+      <Filter>Source Files\Vaults\Vault plugins</Filter>
+    </ClCompile>
+    <ClCompile Include="src\vaults\vault_references\references_vaults_gateway.cpp">
+      <Filter>Source Files\Vaults\Vault references</Filter>
+    </ClCompile>
+    <ClCompile Include="src\vaults\vault_transcriptions\transcriptions_vaults_gateway.cpp">
+      <Filter>Source Files\Vaults\Vault transcriptions</Filter>
+    </ClCompile>
+    <ClCompile Include="src\vaults\vault_notes\notes_vaults_gateway.cpp">
+      <Filter>Source Files\Vaults\Vault notes</Filter>
+    </ClCompile>
+    <ClCompile Include="src\API\rights_checker.cpp">
+      <Filter>Source Files\API</Filter>
+    </ClCompile>
+    <ClCompile Include="src\API\plugins_module\synapso_read.cpp">
+      <Filter>Source Files\API\Plugins module</Filter>
+    </ClCompile>
+    <ClCompile Include="src\API\plugins_module\synapso_send_command.cpp">
+      <Filter>Source Files\API\Plugins module</Filter>
+    </ClCompile>
+    <ClCompile Include="src\audio_parser_engine\include_audio_parser.cpp">
+      <Filter>Source Files\Audio parser engine</Filter>
+    </ClCompile>
+    <ClCompile Include="src\application_layer\command_dispatcher.cpp">
+      <Filter>Source Files\Application layer</Filter>
+    </ClCompile>
+    <ClCompile Include="src\input\input_facade.cpp">
+      <Filter>Source Files\Input</Filter>
+    </ClCompile>
+    <ClCompile Include="src\input\controllers\android\android_input_graphics.cpp">
+      <Filter>Source Files\Input\Controllers\Android</Filter>
+    </ClCompile>
+    <ClCompile Include="src\input\controllers\android\android_input_note.cpp">
+      <Filter>Source Files\Input\Controllers\Android</Filter>
+    </ClCompile>
+    <ClCompile Include="src\input\controllers\linux\linux_input_graphics.cpp">
+      <Filter>Source Files\Input\Controllers\Linux</Filter>
+    </ClCompile>
+    <ClCompile Include="src\input\controllers\linux\linux_input_note.cpp">
+      <Filter>Source Files\Input\Controllers\Linux</Filter>
+    </ClCompile>
+    <ClCompile Include="src\input\controllers\windows\windows_input_graphics.cpp">
+      <Filter>Source Files\Input\Controllers\Windows</Filter>
+    </ClCompile>
+    <ClCompile Include="src\input\controllers\windows\windows_input_note.cpp">
+      <Filter>Source Files\Input\Controllers\Windows</Filter>
+    </ClCompile>
+    <ClCompile Include="src\input\controllers\def_input\input_graphics.cpp">
+      <Filter>Source Files\Input\Controllers\Default input</Filter>
+    </ClCompile>
+    <ClCompile Include="src\input\controllers\def_input\input_note.cpp">
+      <Filter>Source Files\Input\Controllers\Default input</Filter>
+    </ClCompile>
+    <ClCompile Include="src\input\parser\parser.cpp">
+      <Filter>Source Files\Input\Parser</Filter>
+    </ClCompile>
+    <ClCompile Include="src\input\parser\parser_realizations\chats_parser_realization.cpp">
+      <Filter>Source Files\Input\Parser\Parser realizations</Filter>
+    </ClCompile>
+    <ClCompile Include="src\input\parser\parser_realizations\code_parser_realization.cpp">
+      <Filter>Source Files\Input\Parser\Parser realizations</Filter>
+    </ClCompile>
+    <ClCompile Include="src\input\parser\parser_realizations\md_parser_realization.cpp">
+      <Filter>Source Files\Input\Parser\Parser realizations</Filter>
+    </ClCompile>
+    <ClCompile Include="src\input\parser\parser_realizations\mp3_parser_realization.cpp">
+      <Filter>Source Files\Input\Parser\Parser realizations</Filter>
+    </ClCompile>
+    <ClCompile Include="src\input\parser\parser_realizations\mp4_parser_realization.cpp">
+      <Filter>Source Files\Input\Parser\Parser realizations</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\graph_compiler\graph_compiler.cpp">
+      <Filter>Source Files\Core\Graph compiler</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\message_bus\message_bus.cpp">
+      <Filter>Source Files\Core\Message bus</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\handlers_synchronized_command\note_create.cpp">
+      <Filter>Source Files\Core\Handler synchronized command</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\handlers_synchronized_command\note_delete.cpp">
+      <Filter>Source Files\Core\Handler synchronized command</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\handlers_synchronized_command\self_registration\command_registry.cpp">
+      <Filter>Source Files\Core\Handler synchronized command\Self registration command</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\video_transcriptions\audio_parser.cpp">
+      <Filter>Source Files\Core\Video audio transcriptions</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\video_transcriptions\video_parser.cpp">
+      <Filter>Source Files\Core\Video audio transcriptions</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\plugins_executor\plugins_apply.cpp">
+      <Filter>Source Files\Core\Plugins executor</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\plugins_executor\plugins_checker.cpp">
+      <Filter>Source Files\Core\Plugins executor</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\plugins_executor\plugins_download.cpp">
+      <Filter>Source Files\Core\Plugins executor</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\types\audio.cpp">
+      <Filter>Source Files\Core\Types domain</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\types\chat.cpp">
+      <Filter>Source Files\Core\Types domain</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\types\code.cpp">
+      <Filter>Source Files\Core\Types domain</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\types\md.cpp">
+      <Filter>Source Files\Core\Types domain</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\types\video.cpp">
+      <Filter>Source Files\Core\Types domain</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\types\self registration\types_registry.cpp">
+      <Filter>Source Files\Core\Types domain\Self registration</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\view\output\android\android_graph_output.h">
+      <Filter>Source Files\View\Output\Android</Filter>
+    </ClInclude>
+    <ClInclude Include="src\view\output\android\android_text_output.h">
+      <Filter>Source Files\View\Output\Android</Filter>
+    </ClInclude>
+    <ClInclude Include="src\view\output\linux\linux_graph_output.h">
+      <Filter>Source Files\View\Output\Linux</Filter>
+    </ClInclude>
+    <ClInclude Include="src\view\output\linux\linux_text_output.h">
+      <Filter>Source Files\View\Output\Linux</Filter>
+    </ClInclude>
+    <ClInclude Include="src\view\output\windows\windows_graph_output.h">
+      <Filter>Source Files\View\Output\Windows</Filter>
+    </ClInclude>
+    <ClInclude Include="src\view\output\windows\windows_text_output.h">
+      <Filter>Source Files\View\Output\Windows</Filter>
+    </ClInclude>
+    <ClInclude Include="src\view\presentator_reference\presentator_references.h">
+      <Filter>Source Files\View\Presentator references</Filter>
+    </ClInclude>
+    <ClInclude Include="src\view\presentator_node\presentator_interface.h">
+      <Filter>Source Files\View\Presentator notes</Filter>
+    </ClInclude>
+    <ClInclude Include="src\vaults\def_vaults_gateway.h">
+      <Filter>Source Files\Vaults</Filter>
+    </ClInclude>
+    <ClInclude Include="src\vaults\vault_plugins\plugins_vaults_gateway.h">
+      <Filter>Source Files\Vaults\Vault plugins</Filter>
+    </ClInclude>
+    <ClInclude Include="src\vaults\vault_references\references_vaults_gateway.h">
+      <Filter>Source Files\Vaults\Vault references</Filter>
+    </ClInclude>
+    <ClInclude Include="src\vaults\vault_transcriptions\transcriptions_vaults_gateway.h">
+      <Filter>Source Files\Vaults\Vault transcriptions</Filter>
+    </ClInclude>
+    <ClInclude Include="src\vaults\vault_notes\notes_vaults_gateway.h">
+      <Filter>Source Files\Vaults\Vault notes</Filter>
+    </ClInclude>
+    <ClInclude Include="src\API\rights_checker.h">
+      <Filter>Source Files\API</Filter>
+    </ClInclude>
+    <ClInclude Include="src\API\plugins_module\synapso_API.h">
+      <Filter>Source Files\API\Plugins module</Filter>
+    </ClInclude>
+    <ClInclude Include="src\API\plugins_module\synapso_read.h">
+      <Filter>Source Files\API\Plugins module</Filter>
+    </ClInclude>
+    <ClInclude Include="src\API\plugins_module\synapso_send_command.h">
+      <Filter>Source Files\API\Plugins module</Filter>
+    </ClInclude>
+    <ClInclude Include="src\audio_parser_engine\include_audio_parser.h">
+      <Filter>Source Files\Audio parser engine</Filter>
+    </ClInclude>
+    <ClInclude Include="src\application_layer\command_dispatcher.h">
+      <Filter>Source Files\Application layer</Filter>
+    </ClInclude>
+    <ClInclude Include="src\input\controllers\android\android_input.h">
+      <Filter>Source Files\Input\Controllers\Android</Filter>
+    </ClInclude>
+    <ClInclude Include="src\input\controllers\linux\linux_input.h">
+      <Filter>Source Files\Input\Controllers\Linux</Filter>
+    </ClInclude>
+    <ClInclude Include="src\input\controllers\windows\windows_input.h">
+      <Filter>Source Files\Input\Controllers\Windows</Filter>
+    </ClInclude>
+    <ClInclude Include="src\input\controllers\def_input\input.h">
+      <Filter>Source Files\Input\Controllers\Default input</Filter>
+    </ClInclude>
+    <ClInclude Include="src\input\parser\parser.h">
+      <Filter>Source Files\Input\Parser</Filter>
+    </ClInclude>
+    <ClInclude Include="src\input\parser\parser_interface.h">
+      <Filter>Source Files\Input\Parser</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\graph_compiler\graph_compiler.h">
+      <Filter>Source Files\Core\Graph compiler</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\graph_compiler\reference_interface.h">
+      <Filter>Source Files\Core\Graph compiler</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\message_bus\message_bus.h">
+      <Filter>Source Files\Core\Message bus</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\handlers_synchronized_command\self_registration\command_pool.h">
+      <Filter>Source Files\Core\Handler synchronized command\Self registration command</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\handlers_synchronized_command\self_registration\command_registry.h">
+      <Filter>Source Files\Core\Handler synchronized command\Self registration command</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\video_transcriptions\audio_parser.h">
+      <Filter>Source Files\Core\Video audio transcriptions</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\video_transcriptions\video_parser.h">
+      <Filter>Source Files\Core\Video audio transcriptions</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\plugins_executor\plugin_interface.h">
+      <Filter>Source Files\Core\Plugins executor</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\plugins_executor\plugins_apply.h">
+      <Filter>Source Files\Core\Plugins executor</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\plugins_executor\plugins_checker.h">
+      <Filter>Source Files\Core\Plugins executor</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\plugins_executor\plugins_download.h">
+      <Filter>Source Files\Core\Plugins executor</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\types\default.h">
+      <Filter>Source Files\Core\Types domain</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\types\self registration\types_pool.h">
+      <Filter>Source Files\Core\Types domain\Self registration</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\types\self registration\types_registry.h">
+      <Filter>Source Files\Core\Types domain\Self registration</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>
