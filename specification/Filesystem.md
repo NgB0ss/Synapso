@@ -72,11 +72,11 @@ src\
 	  plugin_apply.cpp
 	  plugin_download.h
 	  plugin_download.cpp
-	  def_plugin.h <- <interface>, that need relise every plugin
+	  plugin_interface.h <- <interface>, that need relise every plugin
 	graph_compiler\
 	  graph_compiler.h
 	  graph_compiler.cpp  
-	  def_refs.h <- <interface> of graph compiler
+	  refrence_interface.h <- <interface> of graph compiler
 	video_transcriptions\
 	  video_parser.h
 	  audio_parser.h <- interface, that call audio tr-tor engine
@@ -98,12 +98,14 @@ src\
     
   view\
     presentetor_node\
-	    realization_presentators_to_types\
-	      presentator_md.cpp
-	      presentator_code.cpp
-	      presentator_mp3.cpp (audio type)
-	      presentator_mp4.cpp (video type)
-	      ... <- other types of note presenter
+      presentator_interface.h
+      presentator_choose (?) <- not added in prjct today
+      presentators_realization_\
+	    presentator_md.cpp
+	    presentator_code.cpp
+	    presentator_mp3.cpp (audio type)
+	    presentator_mp4.cpp (video type)
+	    ... <- other types of note presenter
     presentator_reference\
 	    presentator_ref.h
 	    presentator_ref.cpp
