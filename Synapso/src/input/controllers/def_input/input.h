@@ -6,6 +6,9 @@
  *              Interface of controllers.
  */
 
+#ifndef __input_h_
+#define __input_h_
+
 // Main input namespace
 namespace input
 {
@@ -41,16 +44,16 @@ namespace input
      */
     virtual int PushGraphicsAction( const GraphicsInputAction &Action )
     {
-    } /* End of 'input::PushGraphicsAction' function */
+    } /* End of 'input::IInputControllers::PushGraphicsAction' function */
 
     /* Virtual function, that get last input action 
      * ARGUMENTRS: None.
      * RETUNS:
-     *   (GraphicsInputAction &) User action
+     *   (GraphicsInputAction) User action.
      */
-    virtual GraphicsInputAction& GetGraphicsAction( void )
+    virtual GraphicsInputAction GetGraphicsAction( void )
     {
-    } /* End of 'input::GetGraphicsAction' function */
+    } /* End of 'input::IInputControllers::GetGraphicsAction' function */
 
     /*******
      *  NOTE INPUT FUNCTIONs
@@ -65,18 +68,18 @@ namespace input
      */
     virtual int PushNoteAction( const NoteInputAction &Action )
     {
-    } /* End of 'input::PushNoteAction' function */
+    } /* End of 'input::IInputControllers::PushNoteAction' function */
 
     /* Virtual function, that get last input action 
      * ARGUMENTRS: 
      *   - Mode of input, that need to be listened:
      *       const ModeInput Mode;
      * RETUNS:
-     *   (NoteInputAction &) Action that gotten.
+     *   (NoteInputAction) Action that gotten.
      */
-    virtual NoteInputAction& GetNoteAction( void )
+    virtual NoteInputAction GetNoteAction( void )
     {
-    } /* End of 'input::GetNoteAction' function */
+    } /* End of 'input::IInputControllers::GetNoteAction' function */
 
     /* Virtual function, that listen inout and returns, when user make some action
      * ARGUMENST: 
@@ -87,11 +90,13 @@ namespace input
      */
     virtual int ListenInput( const ModeInput Mode )
     {
-    } /* End of 'input::ListenInput' function */
+    } /* End of 'input::IInputControllers::ListenInput' function */
 
     // Notes: maybe that function need return some parser data structure,
     // that wiil be correct parsered
   }; /* End of 'IInputController' class */
 } /* End of 'input' namespace */
+
+#endif // __input_h_
 
 /* END OF 'input.h' FILE */
