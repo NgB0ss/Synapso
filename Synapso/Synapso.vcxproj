@@ -43,7 +43,7 @@
     <ConfigurationType>Application</ConfigurationType>
     <UseDebugLibraries>true</UseDebugLibraries>
     <PlatformToolset>v143</PlatformToolset>
-    <CharacterSet>Unicode</CharacterSet>
+    <CharacterSet>MultiByte</CharacterSet>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
     <ConfigurationType>Application</ConfigurationType>
@@ -70,6 +70,10 @@
     <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
   </ImportGroup>
   <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <OutDir>.\out\</OutDir>
+    <IntDir>.\out\</IntDir>
+  </PropertyGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
     <ClCompile>
       <WarningLevel>Level3</WarningLevel>
@@ -100,9 +104,10 @@
     <ClCompile>
       <WarningLevel>Level3</WarningLevel>
       <SDLCheck>true</SDLCheck>
-      <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions);_CRT_SECURE_NO_WARNINGS</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
       <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalIncludeDirectories>.\src</AdditionalIncludeDirectories>
     </ClCompile>
     <Link>
       <SubSystem>Console</SubSystem>
@@ -175,7 +180,7 @@
     <ClCompile Include="src\view\presentator_note\presentator_realizations\presentator_md.cpp" />
     <ClCompile Include="src\view\presentator_note\presentator_realizations\presentator_mp3.cpp" />
     <ClCompile Include="src\view\presentator_note\presentator_realizations\presentator_mp4.cpp" />
-    <ClCompile Include="src\view\presentator_reference\presentator_references.cpp" />
+    <ClCompile Include="src\view\presentator_references\presentator_references.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="src\API\plugins_module\synapso_API.h" />
@@ -216,7 +221,7 @@
     <ClInclude Include="src\view\output\windows\windows_graph_output.h" />
     <ClInclude Include="src\view\output\windows\windows_text_output.h" />
     <ClInclude Include="src\view\presentator_node\presentator_interface.h" />
-    <ClInclude Include="src\view\presentator_reference\presentator_references.h" />
+    <ClInclude Include="src\view\presentator_references\presentator_references.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

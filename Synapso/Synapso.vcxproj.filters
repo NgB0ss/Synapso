@@ -138,9 +138,6 @@
     <ClCompile Include="src\view\output\windows\windows_text_output.cpp">
       <Filter>Source Files\View\Output\Windows</Filter>
     </ClCompile>
-    <ClCompile Include="src\view\presentator_reference\presentator_references.cpp">
-      <Filter>Source Files\View\Presentator references</Filter>
-    </ClCompile>
     <ClCompile Include="src\view\presentator_note\presentator_realizations\presentator_code.cpp">
       <Filter>Source Files\View\Presentator notes\Presentator realizations</Filter>
     </ClCompile>
@@ -273,6 +270,9 @@
     <ClCompile Include="src\core\types\self registration\types_registry.cpp">
       <Filter>Source Files\Core\Types domain\Self registration</Filter>
     </ClCompile>
+    <ClCompile Include="src\view\presentator_references\presentator_references.cpp">
+      <Filter>Source Files\View\Presentator references</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="src\view\output\android\android_graph_output.h">
@@ -292,9 +292,6 @@
     </ClInclude>
     <ClInclude Include="src\view\output\windows\windows_text_output.h">
       <Filter>Source Files\View\Output\Windows</Filter>
-    </ClInclude>
-    <ClInclude Include="src\view\presentator_reference\presentator_references.h">
-      <Filter>Source Files\View\Presentator references</Filter>
     </ClInclude>
     <ClInclude Include="src\view\presentator_node\presentator_interface.h">
       <Filter>Source Files\View\Presentator notes</Filter>
@@ -391,6 +388,9 @@
     </ClInclude>
     <ClInclude Include="src\core\types\self registration\types_registry.h">
       <Filter>Source Files\Core\Types domain\Self registration</Filter>
+    </ClInclude>
+    <ClInclude Include="src\view\presentator_references\presentator_references.h">
+      <Filter>Source Files\View\Presentator references</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>
