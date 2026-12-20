@@ -28,17 +28,11 @@
     <Filter Include="Source Files\Vaults">
       <UniqueIdentifier>{0b82b39d-a26b-470d-aadf-0ab2ee3ded39}</UniqueIdentifier>
     </Filter>
-    <Filter Include="Source Files\Audio parser engine">
-      <UniqueIdentifier>{91da034f-8c61-4cc3-99e2-cd05cf63f8c8}</UniqueIdentifier>
-    </Filter>
     <Filter Include="Source Files\API">
       <UniqueIdentifier>{368342ff-6b56-4fb8-a8e4-965d42fd7227}</UniqueIdentifier>
     </Filter>
     <Filter Include="Source Files\View\Output">
       <UniqueIdentifier>{8761026d-0f57-4890-a7a4-191977071b29}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source Files\View\Output\Android">
-      <UniqueIdentifier>{5aa6894d-234d-44c3-83ea-3c6235d1f88a}</UniqueIdentifier>
     </Filter>
     <Filter Include="Source Files\View\Output\Linux">
       <UniqueIdentifier>{b9b57eb7-0a22-46df-bf8a-78ffe769e12b}</UniqueIdentifier>
@@ -115,6 +109,15 @@
     <Filter Include="Source Files\Core\Types domain\Self registration">
       <UniqueIdentifier>{c0d199b1-27e2-426c-889a-ca9488685e76}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Source Files\Third-party">
+      <UniqueIdentifier>{8c65c283-cd6c-4052-81c6-73c9e5b97d4f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Third-party\Audio parser engine">
+      <UniqueIdentifier>{91da034f-8c61-4cc3-99e2-cd05cf63f8c8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\View\Output\Android">
+      <UniqueIdentifier>{5aa6894d-234d-44c3-83ea-3c6235d1f88a}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="src\main.cpp">
@@ -170,9 +173,6 @@
     </ClCompile>
     <ClCompile Include="src\API\plugins_module\synapso_send_command.cpp">
       <Filter>Source Files\API\Plugins module</Filter>
-    </ClCompile>
-    <ClCompile Include="src\audio_parser_engine\include_audio_parser.cpp">
-      <Filter>Source Files\Audio parser engine</Filter>
     </ClCompile>
     <ClCompile Include="src\application_layer\command_dispatcher.cpp">
       <Filter>Source Files\Application layer</Filter>
@@ -273,6 +273,12 @@
     <ClCompile Include="src\view\presentator_references\presentator_references.cpp">
       <Filter>Source Files\View\Presentator references</Filter>
     </ClCompile>
+    <ClCompile Include="src\third_party\audio_parser_engine\include_audio_parser.cpp">
+      <Filter>Source Files\Third-party\Audio parser engine</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\types\note_id.cpp">
+      <Filter>Source Files\Core\Types domain</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="src\view\output\android\android_graph_output.h">
@@ -322,9 +328,6 @@
     </ClInclude>
     <ClInclude Include="src\API\plugins_module\synapso_send_command.h">
       <Filter>Source Files\API\Plugins module</Filter>
-    </ClInclude>
-    <ClInclude Include="src\audio_parser_engine\include_audio_parser.h">
-      <Filter>Source Files\Audio parser engine</Filter>
     </ClInclude>
     <ClInclude Include="src\application_layer\command_dispatcher.h">
       <Filter>Source Files\Application layer</Filter>
@@ -391,6 +394,21 @@
     </ClInclude>
     <ClInclude Include="src\view\presentator_references\presentator_references.h">
       <Filter>Source Files\View\Presentator references</Filter>
+    </ClInclude>
+    <ClInclude Include="src\view\output\def_graph_output.h">
+      <Filter>Source Files\View\Output</Filter>
+    </ClInclude>
+    <ClInclude Include="src\view\output\def_text_output.h">
+      <Filter>Source Files\View\Output</Filter>
+    </ClInclude>
+    <ClInclude Include="src\third_party\audio_parser_engine\include_audio_parser.h">
+      <Filter>Source Files\Third-party\Audio parser engine</Filter>
+    </ClInclude>
+    <ClInclude Include="src\third_party\ulid_struct.h">
+      <Filter>Source Files\Third-party</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\types\note_id.h">
+      <Filter>Source Files\Core\Types domain</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>

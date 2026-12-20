@@ -107,11 +107,13 @@
       <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions);_CRT_SECURE_NO_WARNINGS</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
       <LanguageStandard>stdcpp20</LanguageStandard>
-      <AdditionalIncludeDirectories>.\src</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>.\src;C:\Qt\6.12.1\msvc2022_64\include</AdditionalIncludeDirectories>
     </ClCompile>
     <Link>
       <SubSystem>Console</SubSystem>
       <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>Qt6Core.lib;Qt6Gui.lib;Qt6Widgets.lib;%(AdditionalDependencies);Qt6Core.lib;Qt6Gui.lib;Qt6Widgets.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>C:\Qt\6.12.1\msvc2022_64\lib</AdditionalLibraryDirectories>
     </Link>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
@@ -120,12 +122,14 @@
       <FunctionLevelLinking>true</FunctionLevelLinking>
       <IntrinsicFunctions>true</IntrinsicFunctions>
       <SDLCheck>true</SDLCheck>
-      <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <PreprocessorDefinitions>NDEBUG;_CONSOLE;_CRT_SECURE_NO_WARNINGS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>.\src;C:\Qt\6.12.1\msvc2022_64\include</AdditionalIncludeDirectories>
     </ClCompile>
     <Link>
       <SubSystem>Console</SubSystem>
       <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>$(CoreLibraryDependencies);%(AdditionalDependencies);Qt6Core.lib;Qt6Gui.lib;Qt6Widgets.lib</AdditionalDependencies>
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
@@ -133,7 +137,6 @@
     <ClCompile Include="src\API\plugins_module\synapso_send_command.cpp" />
     <ClCompile Include="src\API\rights_checker.cpp" />
     <ClCompile Include="src\application_layer\command_dispatcher.cpp" />
-    <ClCompile Include="src\audio_parser_engine\include_audio_parser.cpp" />
     <ClCompile Include="src\core\graph_compiler\graph_compiler.cpp" />
     <ClCompile Include="src\core\handlers_synchronized_command\note_create.cpp" />
     <ClCompile Include="src\core\handlers_synchronized_command\note_delete.cpp" />
@@ -146,6 +149,7 @@
     <ClCompile Include="src\core\types\chat.cpp" />
     <ClCompile Include="src\core\types\code.cpp" />
     <ClCompile Include="src\core\types\md.cpp" />
+    <ClCompile Include="src\core\types\note_id.cpp" />
     <ClCompile Include="src\core\types\self registration\types_registry.cpp" />
     <ClCompile Include="src\core\types\video.cpp" />
     <ClCompile Include="src\core\video_transcriptions\audio_parser.cpp" />
@@ -166,6 +170,7 @@
     <ClCompile Include="src\input\parser\parser_realizations\mp3_parser_realization.cpp" />
     <ClCompile Include="src\input\parser\parser_realizations\mp4_parser_realization.cpp" />
     <ClCompile Include="src\main.cpp" />
+    <ClCompile Include="src\third_party\audio_parser_engine\include_audio_parser.cpp" />
     <ClCompile Include="src\vaults\vault_notes\notes_vaults_gateway.cpp" />
     <ClCompile Include="src\vaults\vault_plugins\plugins_vaults_gateway.cpp" />
     <ClCompile Include="src\vaults\vault_references\references_vaults_gateway.cpp" />
@@ -188,7 +193,6 @@
     <ClInclude Include="src\API\plugins_module\synapso_send_command.h" />
     <ClInclude Include="src\API\rights_checker.h" />
     <ClInclude Include="src\application_layer\command_dispatcher.h" />
-    <ClInclude Include="src\audio_parser_engine\include_audio_parser.h" />
     <ClInclude Include="src\core\graph_compiler\graph_compiler.h" />
     <ClInclude Include="src\core\graph_compiler\reference_interface.h" />
     <ClInclude Include="src\core\handlers_synchronized_command\self_registration\command_pool.h" />
@@ -199,6 +203,7 @@
     <ClInclude Include="src\core\plugins_executor\plugins_download.h" />
     <ClInclude Include="src\core\plugins_executor\plugin_interface.h" />
     <ClInclude Include="src\core\types\default.h" />
+    <ClInclude Include="src\core\types\note_id.h" />
     <ClInclude Include="src\core\types\self registration\types_pool.h" />
     <ClInclude Include="src\core\types\self registration\types_registry.h" />
     <ClInclude Include="src\core\video_transcriptions\audio_parser.h" />
@@ -209,6 +214,8 @@
     <ClInclude Include="src\input\controllers\windows\windows_input.h" />
     <ClInclude Include="src\input\parser\parser.h" />
     <ClInclude Include="src\input\parser\parser_interface.h" />
+    <ClInclude Include="src\third_party\audio_parser_engine\include_audio_parser.h" />
+    <ClInclude Include="src\third_party\ulid_struct.h" />
     <ClInclude Include="src\vaults\def_vaults_gateway.h" />
     <ClInclude Include="src\vaults\vault_notes\notes_vaults_gateway.h" />
     <ClInclude Include="src\vaults\vault_plugins\plugins_vaults_gateway.h" />
@@ -216,6 +223,8 @@
     <ClInclude Include="src\vaults\vault_transcriptions\transcriptions_vaults_gateway.h" />
     <ClInclude Include="src\view\output\android\android_graph_output.h" />
     <ClInclude Include="src\view\output\android\android_text_output.h" />
+    <ClInclude Include="src\view\output\def_graph_output.h" />
+    <ClInclude Include="src\view\output\def_text_output.h" />
     <ClInclude Include="src\view\output\linux\linux_graph_output.h" />
     <ClInclude Include="src\view\output\linux\linux_text_output.h" />
     <ClInclude Include="src\view\output\windows\windows_graph_output.h" />
