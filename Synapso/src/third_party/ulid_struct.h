@@ -23,10 +23,6 @@ struct ULID {
 	uint8_t data[16];
 
 	ULID() {
-		// for (int i = 0 ; i < 16 ; i++) {
-		// 	data[i] = 0;
-		// }
-
 		// unrolled loop
 		data[0] = 0;
 		data[1] = 0;
@@ -47,11 +43,6 @@ struct ULID {
 	}
 
 	ULID(uint64_t val) {
-		// for (int i = 0 ; i < 16 ; i++) {
-		// 	data[15 - i] = static_cast<uint8_t>(val);
-		// 	val >>= 8;
-		// }
-
 		// unrolled loop
 		data[15] = static_cast<uint8_t>(val);
 
@@ -87,10 +78,6 @@ struct ULID {
 	}
 
 	ULID(const ULID& other) {
-		// for (int i = 0 ; i < 16 ; i++) {
-		// 	data[i] = other.data[i];
-		// }
-
 		// unrolled loop
 		data[0] = other.data[0];
 		data[1] = other.data[1];

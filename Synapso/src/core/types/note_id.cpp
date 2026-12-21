@@ -8,6 +8,17 @@
 
 #include "third_party/ulid_struct.h"
 #include "note_id.h"
+#include <random>
+
+/* Constructor by bytes to note id type 
+ * ARGUMENTS:
+ *   - Data to make note id:
+ *       const std::array<uint8_t, DATA_SIZE> &NewData;
+ */
+types::NoteId::NoteId( const std::array<uint8_t, DATA_SIZE> &NewData )
+{
+  Data = NewData;
+} /* End of 'types::NoteId::NoteId' function */
 
 /* Function to generate random note id
  * ARGUMENTS: None.
@@ -15,6 +26,13 @@
  */
 void types::NoteId::Generate( void )
 {
+  ulid::ULID Gen;
+  std::random_device rd;
+  std::mt19937 engine(rd());
+
+  ulid::EncodeEntropyMt19937(engine, Gen);
+  ulid::EncodeTimeSystemClockNow(Gen);
+  ulid::MarshalBinaryTo(Gen, Data.data());
 } /* End of 'types::NoteId::Generate' function */
 
 /* Function to translate id from app type to string 
@@ -24,7 +42,10 @@ void types::NoteId::Generate( void )
  */
 std::string types::NoteId::to_sring( void ) const 
 {
-  return std::string();
+  ulid::ULID Ul;
+
+  ulid::UnmarshalBinaryFrom(Data.data(), Ul);
+  return ulid::Marshal(Ul);
 } /* End of 'types::NoteId::to_sring' function */
 
 /* Function to get note id from string 
@@ -36,7 +57,10 @@ std::string types::NoteId::to_sring( void ) const
  */
 types::NoteId types::NoteId::from_string( const std::string &Str )
 {
-  return NoteId();
+  std::array<uint8_t, DATA_SIZE> Data;
+
+  ulid::MarshalBinaryTo(ulid::Unmarshal(Str), Data.data());
+  return NoteId(Data);
 } /* End of 'types::NoteId::from_string' function*/
 
 /* Function operator==
@@ -48,7 +72,7 @@ types::NoteId types::NoteId::from_string( const std::string &Str )
  */
 bool types::NoteId::operator==( NoteId Id ) const
 {
-  return true;
+  return Data == Id.Data;
 } /* End of 'types::NoteId::operator==' function */
 
 /* Function operator<
@@ -60,7 +84,7 @@ bool types::NoteId::operator==( NoteId Id ) const
  */
 bool types::NoteId::operator<( NoteId Id ) const
 {
-  return true;
+  return Data < Id.Data;
 } /* End of 'types::NoteId::operator<' function */
 
 /* Function operator=
@@ -72,7 +96,7 @@ bool types::NoteId::operator<( NoteId Id ) const
  */
 types::NoteId& types::NoteId::operator=( const NoteId &Id ) 
 {
-
+  Data = Id.Data;
   return *this;
 } /* End of 'types::NoteId::operator==' function */
 

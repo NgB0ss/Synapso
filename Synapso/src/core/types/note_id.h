@@ -10,17 +10,27 @@
 #define __note_id_h
 
 #include <string>
+#include <array>
 
 // Main types note namespace 
 namespace types
 {
+// Size of data in 1 of note id type
+#define DATA_SIZE 16
+
   class NoteId
   {
   private:
-    // Note id in bytes (realization its ULID algorithms)
-    uint8_t Data[16];
+    // Note id in bytes
+    std::array<uint8_t, DATA_SIZE> Data;
 
   public:
+    /* Constructor by bytes to note id type 
+     * ARGUMENTS:
+     *   - Data to make note id:
+     *       const std::array<uint8_t, DATA_SIZE> &NewData;
+     */
+    NoteId( const std::array<uint8_t, DATA_SIZE> &NewData );
 
     /* Function to generate random note id
      * ARGUMENTS: None.
