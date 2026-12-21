@@ -1,6 +1,6 @@
 /* FILE:        def_graph_output.h
  * AUTHOR:      Ngbs
- * LAST UPDATE: 20.12.2026
+ * LAST UPDATE: 21.12.2026
  * PURPOSE:     Note application project.
  *              Output module.
  *              Default output.
@@ -10,7 +10,7 @@
 #ifndef __def_graph_output_h_
 #define __def_graph_output_h_
 
-#include "third_party/ulid.h"
+#include "core/types/note_id.h"
 
 // Main output namespace 
 namespace output
@@ -21,7 +21,6 @@ namespace output
   private:
 
   public:
-
     /* Function to render graph output
      * ARGUMENTS: None.
      * RETURNS: None.
@@ -33,20 +32,20 @@ namespace output
     /* Function to update state of node 
      * ARGUMENTS: 
      *   - Id of node to update:
-     *       const ulid::ULID &Id;
+     *       const types::NoteId &Id;
      * RETURNS: None.
      */
-    virtual void UpdateNode( const ulid::ULID &Id ) const
+    virtual void UpdateNode( const types::NoteId &Id ) const
     {
     } /* End of 'output::IOutputGraph::UpdateNode' function */
 
     /* Function to focuse on some node 
      * ARGUMENTS:
      *   - Id of node to focuse:
-     *       const ulid::ULID &Id;
+     *       const types::NoteId &Id;
      * RETURNS: None.
      */
-    virtual void FocuseNode( const ulid::ULID &Id ) const
+    virtual void FocuseNode( const types::NoteId &Id ) const
     {
     } /* End of 'output::IOutputGraph::FocuseNode' fnction */
 
@@ -58,7 +57,6 @@ namespace output
     {
     } /* End of 'output::IOutputGraph::UnfocusNode' function */
 
-    
   }; /* End of 'IOutputGraph' class */
 } /* End of 'output' nemaspace */
 
