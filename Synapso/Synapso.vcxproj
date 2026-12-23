@@ -150,7 +150,7 @@
     <ClCompile Include="src\core\types\code.cpp" />
     <ClCompile Include="src\core\types\md.cpp" />
     <ClCompile Include="src\core\types\note_id.cpp" />
-    <ClCompile Include="src\core\types\self registration\types_registry.cpp" />
+    <ClCompile Include="src\core\types\self_registration\types_registry.cpp" />
     <ClCompile Include="src\core\types\video.cpp" />
     <ClCompile Include="src\core\video_transcriptions\audio_parser.cpp" />
     <ClCompile Include="src\core\video_transcriptions\video_parser.cpp" />
@@ -204,8 +204,10 @@
     <ClInclude Include="src\core\plugins_executor\plugin_interface.h" />
     <ClInclude Include="src\core\types\default.h" />
     <ClInclude Include="src\core\types\note_id.h" />
-    <ClInclude Include="src\core\types\self registration\types_pool.h" />
-    <ClInclude Include="src\core\types\self registration\types_registry.h" />
+    <ClInclude Include="src\core\types\self_registration\types_def.h" />
+    <ClInclude Include="src\core\types\self_registration\types_interface.h" />
+    <ClInclude Include="src\core\types\self_registration\types_pool.h" />
+    <ClInclude Include="src\core\types\self_registration\types_registry.h" />
     <ClInclude Include="src\core\video_transcriptions\audio_parser.h" />
     <ClInclude Include="src\core\video_transcriptions\video_parser.h" />
     <ClInclude Include="src\input\controllers\android\android_input.h" />

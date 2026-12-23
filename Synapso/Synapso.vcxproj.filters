@@ -106,9 +106,6 @@
     <Filter Include="Source Files\Core\Types domain">
       <UniqueIdentifier>{b45fd58a-b51b-4196-ba26-95592046ee94}</UniqueIdentifier>
     </Filter>
-    <Filter Include="Source Files\Core\Types domain\Self registration">
-      <UniqueIdentifier>{c0d199b1-27e2-426c-889a-ca9488685e76}</UniqueIdentifier>
-    </Filter>
     <Filter Include="Source Files\Third-party">
       <UniqueIdentifier>{8c65c283-cd6c-4052-81c6-73c9e5b97d4f}</UniqueIdentifier>
     </Filter>
@@ -117,6 +114,9 @@
     </Filter>
     <Filter Include="Source Files\View\Output\Android">
       <UniqueIdentifier>{5aa6894d-234d-44c3-83ea-3c6235d1f88a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Core\Types domain\Self registration">
+      <UniqueIdentifier>{5c1c97a2-4b9c-46f1-90fd-395ae8b477ba}</UniqueIdentifier>
     </Filter>
   </ItemGroup>
   <ItemGroup>
@@ -267,9 +267,6 @@
     <ClCompile Include="src\core\types\video.cpp">
       <Filter>Source Files\Core\Types domain</Filter>
     </ClCompile>
-    <ClCompile Include="src\core\types\self registration\types_registry.cpp">
-      <Filter>Source Files\Core\Types domain\Self registration</Filter>
-    </ClCompile>
     <ClCompile Include="src\view\presentator_references\presentator_references.cpp">
       <Filter>Source Files\View\Presentator references</Filter>
     </ClCompile>
@@ -278,6 +275,9 @@
     </ClCompile>
     <ClCompile Include="src\core\types\note_id.cpp">
       <Filter>Source Files\Core\Types domain</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\types\self_registration\types_registry.cpp">
+      <Filter>Source Files\Core\Types domain\Self registration</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
@@ -386,12 +386,6 @@
     <ClInclude Include="src\core\types\default.h">
       <Filter>Source Files\Core\Types domain</Filter>
     </ClInclude>
-    <ClInclude Include="src\core\types\self registration\types_pool.h">
-      <Filter>Source Files\Core\Types domain\Self registration</Filter>
-    </ClInclude>
-    <ClInclude Include="src\core\types\self registration\types_registry.h">
-      <Filter>Source Files\Core\Types domain\Self registration</Filter>
-    </ClInclude>
     <ClInclude Include="src\view\presentator_references\presentator_references.h">
       <Filter>Source Files\View\Presentator references</Filter>
     </ClInclude>
@@ -409,6 +403,18 @@
     </ClInclude>
     <ClInclude Include="src\core\types\note_id.h">
       <Filter>Source Files\Core\Types domain</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\types\self_registration\types_def.h">
+      <Filter>Source Files\Core\Types domain\Self registration</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\types\self_registration\types_interface.h">
+      <Filter>Source Files\Core\Types domain\Self registration</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\types\self_registration\types_pool.h">
+      <Filter>Source Files\Core\Types domain\Self registration</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\types\self_registration\types_registry.h">
+      <Filter>Source Files\Core\Types domain\Self registration</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>
