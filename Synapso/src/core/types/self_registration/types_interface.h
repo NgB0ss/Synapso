@@ -11,6 +11,7 @@
 #define __types_interface_h_
 
 #include "types_def.h"
+#include <memory>
 
 // Main type domain namespace
 namespace types
@@ -20,7 +21,15 @@ namespace types
   {
   private:
   public:
-
+    /* Function to check valid note or no 
+     * ARGUMENTS: None.
+     * RETURNS: 
+     *   (Bool) Valid or not.
+     */
+    virtual bool IsValid( void )
+    {
+      return true;
+    } /* End of 'types::ITypes::IsValid' function */
   }; /* End of 'ITypes' class */
 
   // Interface to note creators
@@ -31,15 +40,24 @@ namespace types
     /* Virtual function to create some node type 
      * ARFUMENTS: None.
      * RETRUNS:
-     *   (ITypes) Base class of note types.
+     *   (std::unique_ptr<ITypes>) Pointer to base class of note types.
      */
-    virtual ITypes CreateNote( void )
+    virtual std::unique_ptr<ITypes> CreateNote( void )
     {
-      return ITypes();
-    } /* End of 'CreateNote' function */
+      return std::make_unique<ITypes>();
+    } /* End of 'types::ITypesCreators::CreateNote' function */
+
+    // We need here virtual destructor,
+    // because all creators will be delete by base pointer in map
+
+    /* Virtual destructor of type ITypesCreators
+     * ARGUMENTS: None.
+     */
+    virtual ~ITypesCreators( void )
+    {
+    } /* End of 'types::ITypesCreators::~ITypesCreators' function */
   }; /* End of 'ITypesCreators' class */
 } /* End of 'types' namespace */
-
 
 #endif /* __types_interface_h_ */
 

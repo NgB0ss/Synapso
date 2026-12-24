@@ -21,7 +21,7 @@ namespace types
   class TypesPool
   {
   private:
-    std::map<IdTypeNote, ITypesCreators> IdTypeToCreator;  // Property map that saved every registed type (like id type -> creator class)
+    std::map<IdTypeNote, std::unique_ptr<ITypesCreators>> IdTypeToCreator;  // Property map that saved every registed type (like id type -> creator class)
   public:
     /* Function to create singleton meyers of types pool
      * ARGUMENTS: None.
@@ -39,11 +39,11 @@ namespace types
      *   - Id of note type to create:
      *       const IdNoteType &Id;
      * RETURNS: 
-     *   (ITypes) Some type of note by Id.
+     *   (std::unique_ptr<ITypes>) Some type of note by Id (unique ptr).
      */
-    ITypes CreateNote( const IdTypeNote &Id )
+    std::unique_ptr<ITypes> CreateNote( const IdTypeNote &Id )
     {
-      return IdTypeToCreator[Id].CreateNote();
+      return IdTypeToCreator[Id]->CreateNote();
     } /* End of 'types::TypesPool::CreateNote' function */
 
     /* Function to add new type to pool
@@ -51,12 +51,12 @@ namespace types
      *   - Id of note type to add:
      *       const IdTypeNote &Id;
      *   - Creator class to this note:
-     *       const IdTypesCreators &Creator;
+     *       std::unique_ptr<IdTypesCreators> Creator;
      * RETURNS: None.
      */
-    void AddType( const IdTypeNote &Id, const ITypesCreators &Creator )
+    void AddType( const IdTypeNote &Id, std::unique_ptr<ITypesCreators> Creator )
     {
-      IdTypeToCreator[Id] = Creator;
+      IdTypeToCreator[Id] = std::move(Creator);
     } /* End of 'types::TypesPool::AddType' function */
   }; /* End of 'TypesPool' class */
 } /* End of 'types' namespace */

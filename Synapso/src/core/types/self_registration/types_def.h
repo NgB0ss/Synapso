@@ -26,6 +26,30 @@ namespace types
     Chats,
     */
   }; /* End of 'IdTypeNote' class */
+
+  // Struct to insect other note datas
+  struct IData
+  {
+    /* Virtual destructor to type IData
+     * ARGUMENTS: None.
+     */
+    virtual ~IData( void )
+    {
+    } /* End of '~IData' function */
+  }; /* End of 'IData' struct */
+
+  // Struct to share metadata to creator
+  struct IMetaData
+  {
+    // Maybe save some def data, like data creation or something other
+
+    /* Virtual destructor of MetaData class 
+     * ARGYMENTS: None.
+     */
+    virtual ~IMetaData( void )
+    {
+    } /* End of '~IMetaData' function */
+  }; /* End of 'MetaData' struct */
 } /* End of 'types' namespace */
 
 #endif /* __types_def_h_ */

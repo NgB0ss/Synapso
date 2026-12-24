@@ -1,6 +1,6 @@
 /* FILE:        note_id.h
  * AUTHOR:      Ngbs
- * LAST UPDATE: 20.12.2026
+ * LAST UPDATE: 24.12.2026
  * PURPOSE:     Note application project.
  *              Type domain module.
  *              Node Id header file.
@@ -22,9 +22,15 @@ namespace types
   {
   private:
     // Note id in bytes
-    std::array<uint8_t, DATA_SIZE> Data;
+    std::array<uint8_t, DATA_SIZE> Data {};
 
   public:
+    /* Default note id type constructor
+     * ARGUMENTS: None.
+     * RETURNS: None.
+     */
+    NoteId( void ) = default;
+
     /* Constructor by bytes to note id type 
      * ARGUMENTS:
      *   - Data to make note id:

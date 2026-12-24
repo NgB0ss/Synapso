@@ -380,9 +380,6 @@
     <ClInclude Include="src\core\plugins_executor\plugins_download.h">
       <Filter>Source Files\Core\Plugins executor</Filter>
     </ClInclude>
-    <ClInclude Include="src\core\types\default.h">
-      <Filter>Source Files\Core\Types domain</Filter>
-    </ClInclude>
     <ClInclude Include="src\view\presentator_references\presentator_references.h">
       <Filter>Source Files\View\Presentator references</Filter>
     </ClInclude>

@@ -25,17 +25,17 @@ namespace types
      *   - Id of type note to add to pool:
      *       const IdTypeNote &Id;
      *   - Creator to this note:
-     *       const ITypesCreators &Creator;
+     *       std::unique_ptr<ITypesCreators> Creator;
      */
-    RegistratorNoteType( const IdTypeNote &Id, const ITypesCreators &Creator )
+    RegistratorNoteType( const IdTypeNote &Id, std::unique_ptr<ITypesCreators> Creator )
     {
-      TypesPool::Instance().AddType(Id, Creator);
+      TypesPool::Instance().AddType(Id, std::move(Creator));
     } /* End of 'types::RegistratorNoteType::RegistratorNoteType' function */
   };
 }
 
 #define TYPE_REGISTRATION( IdNewType, CreatorToNewType ) \
-  static types::RegistratorNoteType _(IdNewType, CreatorToNewType);
+  static types::RegistratorNoteType _(IdNewType, std::make_unique<CreatorToNewType>());
 
 #endif /* __types_registry_h_ */
 

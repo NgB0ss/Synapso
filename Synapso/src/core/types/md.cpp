@@ -8,7 +8,10 @@
  */
 
 #include "self_registration/types_registry.h"
-          
+#include <string>
+#include <vector>
+#include "note_id.h"
+
 // Main types domain namespace
 namespace types
 {
@@ -16,9 +19,28 @@ namespace types
   class MdTypeNote : public ITypes
   {
   private:
-    // some data
+    std::string Content {};  // Main note content
+    
+    // Meta data
+    NoteId Id {};                     // Id of this note
+    std::string Tittle {};         // Tittle of md note
+    std::string Data {};           // Data of creating md note
+    std::vector<std::string> Tags; // Tags of this note
+    
+    /* Note:
+     *  Maybe i also need save reference with tags, and create my struct to save it,
+     *  to better provide code.
+     */
   public:
-    // some md functions
+    /* Function to check valid note or not 
+     * ARGUMENTS: None.
+     * RETURNS:
+     *   (bool) Valid or not.
+     */
+    bool IsValid( void ) override
+    {
+      return false;
+    } /* End of 'MdTypeNode::IsValid' function */
   }; /* End of 'MdTypeNote' class*/
 
   // Realizing creator class
@@ -29,15 +51,15 @@ namespace types
     /* Virtual function to create some node type 
      * ARFUMENTS: None.
      * RETRUNS:
-     *   (ITypes) Base class of note types.
+     *   (std::unique_ptr<ITypes> ) Base class of note types.
      */
-    ITypes CreateNote( void ) override
+    std::unique_ptr<ITypes> CreateNote( void ) override
     {
-      return MdTypeNote();
+      return std::make_unique<MdTypeNote>();
     } /* End of 'types::MdTypeCreator::CreateNote' function */
   }; /* End of 'MdTypeCreator' class */
 } /* End of 'types' namespace*/
 
-TYPE_REGISTRATION(types::IdTypeNote::Md, types::MdTypeCreator())
+TYPE_REGISTRATION(types::IdTypeNote::Md, types::MdTypeCreator)
 
 /* END OF 'md.cpp' FILE */
