@@ -276,9 +276,6 @@
     <ClCompile Include="src\core\types\note_id.cpp">
       <Filter>Source Files\Core\Types domain</Filter>
     </ClCompile>
-    <ClCompile Include="src\core\types\self_registration\types_registry.cpp">
-      <Filter>Source Files\Core\Types domain\Self registration</Filter>
-    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="src\view\output\android\android_graph_output.h">

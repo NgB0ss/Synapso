@@ -29,14 +29,13 @@ namespace types
   private:
   public:
     /* Virtual function to create some node type 
-     * ARFUMENTS:
-     *   - Id note type:
-             const IdNoteType &Id;
+     * ARFUMENTS: None.
      * RETRUNS:
      *   (ITypes) Base class of note types.
      */
-    virtual ITypes CreateNote( const IdTypeNote &Id )
+    virtual ITypes CreateNote( void )
     {
+      return ITypes();
     } /* End of 'CreateNote' function */
   }; /* End of 'ITypesCreators' class */
 } /* End of 'types' namespace */

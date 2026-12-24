@@ -7,24 +7,37 @@
  *              Source code file.
  */
 
-#include "self_registration/types_pool.h"
-
+#include "self_registration/types_registry.h"
+          
 // Main types domain namespace
 namespace types
 {
-  // Realizing creator class
-  class MdTypeCreator : ITypesCreators
-  {
-  private:
-  public:
-  }; /* End of 'MdTypeCreator' class */
-
   // Realizing note type class
-  class MdTypeNote : ITypes
+  class MdTypeNote : public ITypes
+  {
+  private:
+    // some data
+  public:
+    // some md functions
+  }; /* End of 'MdTypeNote' class*/
+
+  // Realizing creator class
+  class MdTypeCreator : public ITypesCreators
   {
   private:
   public:
-  }; /* End of 'MdTypeNote' class*/
+    /* Virtual function to create some node type 
+     * ARFUMENTS: None.
+     * RETRUNS:
+     *   (ITypes) Base class of note types.
+     */
+    ITypes CreateNote( void ) override
+    {
+      return MdTypeNote();
+    } /* End of 'types::MdTypeCreator::CreateNote' function */
+  }; /* End of 'MdTypeCreator' class */
 } /* End of 'types' namespace*/
+
+TYPE_REGISTRATION(types::IdTypeNote::Md, types::MdTypeCreator())
 
 /* END OF 'md.cpp' FILE */

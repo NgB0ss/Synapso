@@ -28,7 +28,7 @@ namespace types
      * RETURNS:
      *   (TypesPool&) Pool of types (shared reference).
      */
-    TypesPool& Instance( void )
+    static TypesPool& Instance( void )
     {
       static TypesPool Pool;
       return Pool;
@@ -43,11 +43,23 @@ namespace types
      */
     ITypes CreateNote( const IdTypeNote &Id )
     {
-      return IdTypeToCreator[Id].CreateNote(Id);
-    }
+      return IdTypeToCreator[Id].CreateNote();
+    } /* End of 'types::TypesPool::CreateNote' function */
+
+    /* Function to add new type to pool
+     * ARGUMENTS:
+     *   - Id of note type to add:
+     *       const IdTypeNote &Id;
+     *   - Creator class to this note:
+     *       const IdTypesCreators &Creator;
+     * RETURNS: None.
+     */
+    void AddType( const IdTypeNote &Id, const ITypesCreators &Creator )
+    {
+      IdTypeToCreator[Id] = Creator;
+    } /* End of 'types::TypesPool::AddType' function */
   }; /* End of 'TypesPool' class */
 } /* End of 'types' namespace */
-
 
 #endif /* __types_pool_h_ */
 
