@@ -12,30 +12,34 @@
 
 #include "types_pool.h"
 
-// Main types class 
-namespace types
+// Main business-logic namespace 
+namespace core
 {
-  // Registrator class, to add to types pool
-  class RegistratorNoteType
+  // Main types class 
+  namespace types
   {
-  private:
-  public:
-    /* Constructor to class RegistratorNoteType
-     * ARGUMENTS:
-     *   - Id of type note to add to pool:
-     *       const IdTypeNote &Id;
-     *   - Creator to this note:
-     *       std::unique_ptr<ITypesCreators> Creator;
-     */
-    RegistratorNoteType( const IdTypeNote &Id, std::unique_ptr<ITypesCreators> Creator )
+    // Registrator class, to add to types pool
+    class RegistratorNoteType
     {
-      TypesPool::Instance().AddType(Id, std::move(Creator));
-    } /* End of 'types::RegistratorNoteType::RegistratorNoteType' function */
-  };
-}
+    private:
+    public:
+      /* Constructor to class RegistratorNoteType
+       * ARGUMENTS:
+       *   - Id of type note to add to pool:
+       *       const IdTypeNote &Id;
+       *   - Creator to this note:
+       *       std::unique_ptr<ITypesCreators> Creator;
+       */
+      RegistratorNoteType( const IdTypeNote &Id, std::unique_ptr<ITypesCreators> Creator )
+      {
+        TypesPool::Instance().AddType(Id, std::move(Creator));
+      } /* End of 'types::RegistratorNoteType::RegistratorNoteType' function */
+    }; /* End of 'RegistratorNoteType' class */
+  } /* End of 'types' namespace */
+} /* End of 'core' namespace */
 
 #define TYPE_REGISTRATION( IdNewType, CreatorToNewType ) \
-  static types::RegistratorNoteType _(IdNewType, std::make_unique<CreatorToNewType>());
+  static core::types::RegistratorNoteType _(IdNewType, std::make_unique<CreatorToNewType>());
 
 #endif /* __types_registry_h_ */
 

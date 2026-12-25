@@ -118,6 +118,9 @@
     <Filter Include="Source Files\Core\Types domain\Self registration">
       <UniqueIdentifier>{5c1c97a2-4b9c-46f1-90fd-395ae8b477ba}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Source Files\Input\Parser\Parser realizations\Self registration">
+      <UniqueIdentifier>{6fa3f276-772b-4397-9b82-5c7763ab776e}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="src\main.cpp">
@@ -409,6 +412,15 @@
     </ClInclude>
     <ClInclude Include="src\core\types\self_registration\types_registry.h">
       <Filter>Source Files\Core\Types domain\Self registration</Filter>
+    </ClInclude>
+    <ClInclude Include="src\input\parser\parser_realizations\self_registration\parsers_interface.h">
+      <Filter>Source Files\Input\Parser\Parser realizations\Self registration</Filter>
+    </ClInclude>
+    <ClInclude Include="src\input\parser\parser_realizations\self_registration\parsers_pool.h">
+      <Filter>Source Files\Input\Parser\Parser realizations\Self registration</Filter>
+    </ClInclude>
+    <ClInclude Include="src\input\parser\parser_realizations\self_registration\parsers_regisrty.h">
+      <Filter>Source Files\Input\Parser\Parser realizations\Self registration</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>

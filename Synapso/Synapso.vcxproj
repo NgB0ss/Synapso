@@ -214,6 +214,9 @@
     <ClInclude Include="src\input\controllers\windows\windows_input.h" />
     <ClInclude Include="src\input\parser\parser.h" />
     <ClInclude Include="src\input\parser\parser_interface.h" />
+    <ClInclude Include="src\input\parser\parser_realizations\self_registration\parsers_interface.h" />
+    <ClInclude Include="src\input\parser\parser_realizations\self_registration\parsers_pool.h" />
+    <ClInclude Include="src\input\parser\parser_realizations\self_registration\parsers_regisrty.h" />
     <ClInclude Include="src\third_party\audio_parser_engine\include_audio_parser.h" />
     <ClInclude Include="src\third_party\ulid_struct.h" />
     <ClInclude Include="src\vaults\def_vaults_gateway.h" />
