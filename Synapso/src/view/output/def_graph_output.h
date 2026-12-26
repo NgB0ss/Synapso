@@ -1,6 +1,6 @@
 /* FILE:        def_graph_output.h
  * AUTHOR:      Ngbs
- * LAST UPDATE: 21.12.2026
+ * LAST UPDATE: 26.12.2026
  * PURPOSE:     Note application project.
  *              Output module.
  *              Default output.
@@ -35,7 +35,7 @@ namespace output
      *       const types::NoteId &Id;
      * RETURNS: None.
      */
-    virtual void UpdateNode( const types::NoteId &Id ) const
+    virtual void UpdateNode( const core::types::NoteId &Id ) const
     {
     } /* End of 'output::IOutputGraph::UpdateNode' function */
 
@@ -45,7 +45,7 @@ namespace output
      *       const types::NoteId &Id;
      * RETURNS: None.
      */
-    virtual void FocuseNode( const types::NoteId &Id ) const
+    virtual void FocuseNode( const core::types::NoteId &Id ) const
     {
     } /* End of 'output::IOutputGraph::FocuseNode' fnction */
 

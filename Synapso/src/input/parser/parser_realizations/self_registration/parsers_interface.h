@@ -12,6 +12,9 @@
 #ifndef __parsers_interface_h_
 #define __parsers_interface_h_
 
+#include "parsers_def.h"
+#include "core/types/self_registration/types_def.h"
+
 // Main input namespace 
 namespace input
 {
@@ -23,10 +26,14 @@ namespace input
     private:
     public:
       /* Virtual function to parsing some action from user
-       * ARGUMENTS: None.
-       * RETURNS: None.
+       * ARGUMENTS: 
+       *   - Action that make user:
+       *       const Action &Act;
+       * RETURNS: 
+       *   (ParsedCommand) Command that we parsed from THIS Action.
        */
-      virtual void Parsing( void )
+      virtual ParsedCommand ParseCommand( const Action &Act, 
+                                          const core::types::IdTypeNote &IdType = core::types::IdTypeNote::NoType )
       {
       } /* End of 'input::parsers::IParser::Parsing' function */
     }; /* End of 'IParser' class */

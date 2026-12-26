@@ -21,6 +21,7 @@ namespace core
     // Note: After MVP I will add string constant and string IdType to plugin developer
     enum class IdTypeNote
     {
+      NoType, // Note havent type (not note)
       Md,     // Markdown type
       Code,   // Source code type
       /* Some other types that i not add in MVP

@@ -25,6 +25,13 @@ namespace core
     {
     private:
       std::map<IdTypeNote, std::unique_ptr<ITypesCreators>> IdTypeToCreator;  // Property map that saved every registed type (like id type -> creator class)
+
+      /* Make default ctor private */
+      TypesPool( void ) = default;
+      
+      /* Make default dtor private */
+      ~TypesPool( void ) = default;
+
     public:
       /* Function to create singleton meyers of types pool
        * ARGUMENTS: None.
@@ -61,6 +68,12 @@ namespace core
       {
         IdTypeToCreator[Id] = std::move(Creator);
       } /* End of 'types::TypesPool::AddType' function */
+
+      /****** Delete each copy ctor ******/
+      TypesPool( const TypesPool& ) = delete;
+      TypesPool( const TypesPool&& ) = delete;
+      TypesPool& operator=( const TypesPool& ) = delete;
+      TypesPool& operator=( const TypesPool&& ) = delete;
     }; /* End of 'TypesPool' class */
   } /* End of 'types' namespace */
 } /* End of 'core' namespace */

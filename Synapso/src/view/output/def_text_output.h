@@ -1,6 +1,6 @@
 /* FILE:        def_text_output.h
  * AUTHOR:      Ngbs
- * LAST UPDATE: 21.12.2026
+ * LAST UPDATE: 26.12.2026
  * PURPOSE:     Note application project.
  *              Output module.
  *              Default output.
@@ -27,7 +27,7 @@ namespace output
      *       const NoteId &Id;
      * RETURNS: None.
      */
-    virtual void Render( const types::NoteId &Id ) const
+    virtual void Render( const core::types::NoteId &Id ) const
     {
     } /* End of 'output::IOutputText::Render' function */
 
@@ -45,7 +45,7 @@ namespace output
      *       const types::NoteId &Id;
      * RETURNS: None.
      */
-    virtual void UpdateText( const types::NoteId &Id ) const
+    virtual void UpdateText( const core::types::NoteId &Id ) const
     {
     } /* End of '' function */
   }; /* End of 'IOutputText' class */

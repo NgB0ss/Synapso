@@ -212,8 +212,10 @@
     <ClInclude Include="src\input\controllers\def_input\input.h" />
     <ClInclude Include="src\input\controllers\linux\linux_input.h" />
     <ClInclude Include="src\input\controllers\windows\windows_input.h" />
+    <ClInclude Include="src\input\input_facade.h" />
     <ClInclude Include="src\input\parser\parser.h" />
     <ClInclude Include="src\input\parser\parser_interface.h" />
+    <ClInclude Include="src\input\parser\parser_realizations\self_registration\parsers_def.h" />
     <ClInclude Include="src\input\parser\parser_realizations\self_registration\parsers_interface.h" />
     <ClInclude Include="src\input\parser\parser_realizations\self_registration\parsers_pool.h" />
     <ClInclude Include="src\input\parser\parser_realizations\self_registration\parsers_regisrty.h" />

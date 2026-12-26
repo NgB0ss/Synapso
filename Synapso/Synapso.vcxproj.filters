@@ -422,5 +422,11 @@
     <ClInclude Include="src\input\parser\parser_realizations\self_registration\parsers_regisrty.h">
       <Filter>Source Files\Input\Parser\Parser realizations\Self registration</Filter>
     </ClInclude>
+    <ClInclude Include="src\input\input_facade.h">
+      <Filter>Source Files\Input</Filter>
+    </ClInclude>
+    <ClInclude Include="src\input\parser\parser_realizations\self_registration\parsers_def.h">
+      <Filter>Source Files\Input\Parser\Parser realizations\Self registration</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>
