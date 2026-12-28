@@ -10,6 +10,9 @@
 
 #include "self_registration/presentators_note_registry.h"
 
+/* third-party incl */
+#include "third_party/md4c/md4c.h"
+
 namespace view
 {
   namespace presentators

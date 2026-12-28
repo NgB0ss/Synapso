@@ -243,9 +243,6 @@
     <ClCompile Include="src\core\handlers_synchronized_command\note_delete.cpp">
       <Filter>Source Files\Core\Handler synchronized command</Filter>
     </ClCompile>
-    <ClCompile Include="src\core\handlers_synchronized_command\self_registration\command_registry.cpp">
-      <Filter>Source Files\Core\Handler synchronized command\Self registration command</Filter>
-    </ClCompile>
     <ClCompile Include="src\core\video_transcriptions\audio_parser.cpp">
       <Filter>Source Files\Core\Video audio transcriptions</Filter>
     </ClCompile>
@@ -365,10 +362,10 @@
     <ClInclude Include="src\core\message_bus\message_bus.h">
       <Filter>Source Files\Core\Message bus</Filter>
     </ClInclude>
-    <ClInclude Include="src\core\handlers_synchronized_command\self_registration\command_pool.h">
+    <ClInclude Include="src\core\handlers_synchronized_command\self_registration\commands_pool.h">
       <Filter>Source Files\Core\Handler synchronized command\Self registration command</Filter>
     </ClInclude>
-    <ClInclude Include="src\core\handlers_synchronized_command\self_registration\command_registry.h">
+    <ClInclude Include="src\core\handlers_synchronized_command\self_registration\commands_registry.h">
       <Filter>Source Files\Core\Handler synchronized command\Self registration command</Filter>
     </ClInclude>
     <ClInclude Include="src\core\video_transcriptions\audio_parser.h">
@@ -454,6 +451,12 @@
     </ClInclude>
     <ClInclude Include="src\view\presentator_note\presentator_interface.h">
       <Filter>Source Files\View\Presentator notes</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\handlers_synchronized_command\self_registration\commands_def.h">
+      <Filter>Source Files\Core\Handler synchronized command\Self registration command</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\handlers_synchronized_command\self_registration\commands_interface.h">
+      <Filter>Source Files\Core\Handler synchronized command\Self registration command</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>

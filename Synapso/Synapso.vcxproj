@@ -140,7 +140,6 @@
     <ClCompile Include="src\core\graph_compiler\graph_compiler.cpp" />
     <ClCompile Include="src\core\handlers_synchronized_command\note_create.cpp" />
     <ClCompile Include="src\core\handlers_synchronized_command\note_delete.cpp" />
-    <ClCompile Include="src\core\handlers_synchronized_command\self_registration\command_registry.cpp" />
     <ClCompile Include="src\core\message_bus\message_bus.cpp" />
     <ClCompile Include="src\core\plugins_executor\plugins_apply.cpp" />
     <ClCompile Include="src\core\plugins_executor\plugins_checker.cpp" />
@@ -196,8 +195,10 @@
     <ClInclude Include="src\application_layer\command_dispatcher.h" />
     <ClInclude Include="src\core\graph_compiler\graph_compiler.h" />
     <ClInclude Include="src\core\graph_compiler\reference_interface.h" />
-    <ClInclude Include="src\core\handlers_synchronized_command\self_registration\command_pool.h" />
-    <ClInclude Include="src\core\handlers_synchronized_command\self_registration\command_registry.h" />
+    <ClInclude Include="src\core\handlers_synchronized_command\self_registration\commands_def.h" />
+    <ClInclude Include="src\core\handlers_synchronized_command\self_registration\commands_interface.h" />
+    <ClInclude Include="src\core\handlers_synchronized_command\self_registration\commands_pool.h" />
+    <ClInclude Include="src\core\handlers_synchronized_command\self_registration\commands_registry.h" />
     <ClInclude Include="src\core\message_bus\message_bus.h" />
     <ClInclude Include="src\core\plugins_executor\plugins_apply.h" />
     <ClInclude Include="src\core\plugins_executor\plugins_checker.h" />
