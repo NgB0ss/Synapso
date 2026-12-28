@@ -1,6 +1,6 @@
 /* FILE:        types_regisrty.h
  * AUTHOR:      Ngbs
- * LAST UPDATE: 24.12.2026
+ * LAST UPDATE: 28.12.2026
  * PURPOSE:     Note application project.
  *              Type domain module.
  *              Types registration module.
@@ -38,6 +38,11 @@ namespace core
   } /* End of 'types' namespace */
 } /* End of 'core' namespace */
 
+/* Macro types registration
+ * ARGUMENTS:
+ *   - Id of type to registration (after add plugin need realize string type id)
+ *   - Creator of new type class to registration;
+ */
 #define TYPE_REGISTRATION( IdNewType, CreatorToNewType ) \
   static core::types::RegistratorNoteType _(IdNewType, std::make_unique<CreatorToNewType>());
 

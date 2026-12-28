@@ -39,7 +39,11 @@ namespace input
   } /* End of 'parsers' namespace*/
 } /* End of 'input' namespace */
 
-// Macro parses registration
+/* Macro parses registration
+ * ARGUMENTS:
+ *   - Type id to reg;
+ *   - Parser type to reg;
+ */
 #define PARSER_REGISTRATION( TypeId, Parser ) \
   static input::parsers::RegistratorParsers _(TypeId, std::make_unique<Parser>());
 
