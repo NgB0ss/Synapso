@@ -18,7 +18,17 @@ namespace view
     {
     private:
     public:
+      /* Override function to present note to output component
+       * ARGUMENTS:
+       *   - Note id to be present:
+       *       const core::types::NoteId &Id;
+       * RETURNS:
+       *   (NoteModel) Model to output note.
+       */
+      NoteModel Presentation( const core::types::NoteId &Id ) override
+      {
 
+      } /* End of 'view::output::Presentation' function */
     }; /* End of 'MdPresentator' class */
   } /* End of 'presentators' namespace */
 } /* End of 'view' namespace */
