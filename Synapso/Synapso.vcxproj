@@ -104,7 +104,7 @@
     <ClCompile>
       <WarningLevel>Level3</WarningLevel>
       <SDLCheck>true</SDLCheck>
-      <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions);_CRT_SECURE_NO_WARNINGS</PreprocessorDefinitions>
+      <PreprocessorDefinitions>_CRT_SECURE_NO_WARNINGS</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
       <LanguageStandard>stdcpp20</LanguageStandard>
       <AdditionalIncludeDirectories>.\src;C:\Qt\6.12.1\msvc2022_64\include</AdditionalIncludeDirectories>
@@ -122,7 +122,7 @@
       <FunctionLevelLinking>true</FunctionLevelLinking>
       <IntrinsicFunctions>true</IntrinsicFunctions>
       <SDLCheck>true</SDLCheck>
-      <PreprocessorDefinitions>NDEBUG;_CONSOLE;_CRT_SECURE_NO_WARNINGS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <PreprocessorDefinitions>_CRT_SECURE_NO_WARNINGS</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
       <AdditionalIncludeDirectories>.\src;C:\Qt\6.12.1\msvc2022_64\include</AdditionalIncludeDirectories>
     </ClCompile>
@@ -170,6 +170,7 @@
     <ClCompile Include="src\input\parser\parser_realizations\mp4_parser_realization.cpp" />
     <ClCompile Include="src\main.cpp" />
     <ClCompile Include="src\third_party\audio_parser_engine\include_audio_parser.cpp" />
+    <ClCompile Include="src\third_party\md4c\md4c.c" />
     <ClCompile Include="src\vaults\vault_notes\notes_vaults_gateway.cpp" />
     <ClCompile Include="src\vaults\vault_plugins\plugins_vaults_gateway.cpp" />
     <ClCompile Include="src\vaults\vault_references\references_vaults_gateway.cpp" />
@@ -180,6 +181,7 @@
     <ClCompile Include="src\view\output\linux\linux_text_output.cpp" />
     <ClCompile Include="src\view\output\windows\windows_graph_output.cpp" />
     <ClCompile Include="src\view\output\windows\windows_text_output.cpp" />
+    <ClCompile Include="src\view\presentator_note\presentator.cpp" />
     <ClCompile Include="src\view\presentator_note\presentator_realizations\presentator_code.cpp" />
     <ClCompile Include="src\view\presentator_note\presentator_realizations\presentator_md.cpp" />
     <ClCompile Include="src\view\presentator_note\presentator_realizations\presentator_mp3.cpp" />
@@ -214,12 +216,12 @@
     <ClInclude Include="src\input\controllers\windows\windows_input.h" />
     <ClInclude Include="src\input\input_facade.h" />
     <ClInclude Include="src\input\parser\parser.h" />
-    <ClInclude Include="src\input\parser\parser_interface.h" />
     <ClInclude Include="src\input\parser\parser_realizations\self_registration\parsers_def.h" />
     <ClInclude Include="src\input\parser\parser_realizations\self_registration\parsers_interface.h" />
     <ClInclude Include="src\input\parser\parser_realizations\self_registration\parsers_pool.h" />
     <ClInclude Include="src\input\parser\parser_realizations\self_registration\parsers_regisrty.h" />
     <ClInclude Include="src\third_party\audio_parser_engine\include_audio_parser.h" />
+    <ClInclude Include="src\third_party\md4c\md4c.h" />
     <ClInclude Include="src\third_party\ulid_struct.h" />
     <ClInclude Include="src\vaults\def_vaults_gateway.h" />
     <ClInclude Include="src\vaults\vault_notes\notes_vaults_gateway.h" />
@@ -234,7 +236,12 @@
     <ClInclude Include="src\view\output\linux\linux_text_output.h" />
     <ClInclude Include="src\view\output\windows\windows_graph_output.h" />
     <ClInclude Include="src\view\output\windows\windows_text_output.h" />
-    <ClInclude Include="src\view\presentator_node\presentator_interface.h" />
+    <ClInclude Include="src\view\presentator_note\presentator.h" />
+    <ClInclude Include="src\view\presentator_note\presentator_interface.h" />
+    <ClInclude Include="src\view\presentator_note\presentator_realizations\self_registration\presentator_note_def.h" />
+    <ClInclude Include="src\view\presentator_note\presentator_realizations\self_registration\presentators_note_interface.h" />
+    <ClInclude Include="src\view\presentator_note\presentator_realizations\self_registration\presentators_note_pool.h" />
+    <ClInclude Include="src\view\presentator_note\presentator_realizations\self_registration\presentators_note_registry.h" />
     <ClInclude Include="src\view\presentator_references\presentator_references.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />

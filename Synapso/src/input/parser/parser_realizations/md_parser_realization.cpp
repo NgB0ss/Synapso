@@ -1,6 +1,6 @@
 /* FILE:        md_parser_realization.cpp
  * AUTHOR:      Ngbs
- * LAST UPDATE: 26.12.2026
+ * LAST UPDATE: 28.12.2026
  * PURPOSE:     Note application project.
  *              Input module.
  *              Parsers.
@@ -33,10 +33,13 @@ namespace input
                                   const core::types::IdTypeNote &IdType = core::types::IdTypeNote::NoType ) override
       {
 
-
+        return ParsedCommand();
       } /* End of 'input::parsers::MdParser::Parsing' function */
     }; /* End of 'MdParser' class */
   } /* End of 'parsers' namespace */
 } /* End of 'input' namespace */
+
+// Registration parser md
+PARSER_REGISTRATION(core::types::IdTypeNote::Md, input::parsers::MdParser)
 
 /* END OF 'md_parser_realization.cpp' FILE */

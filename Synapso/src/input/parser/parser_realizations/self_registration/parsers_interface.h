@@ -1,6 +1,6 @@
 /* FILE:        parsers_interface.h
  * AUTHOR:      Ngbs
- * LAST UPDATE: 26.12.2026
+ * LAST UPDATE: 28.12.2026
  * PURPOSE:     Note application project.
  *              Input module.
  *              Parsers.
@@ -35,6 +35,7 @@ namespace input
       virtual ParsedCommand ParseCommand( const Action &Act, 
                                           const core::types::IdTypeNote &IdType = core::types::IdTypeNote::NoType )
       {
+        return ParsedCommand();
       } /* End of 'input::parsers::IParser::Parsing' function */
     }; /* End of 'IParser' class */
   } /* End of 'parsers' namespace */

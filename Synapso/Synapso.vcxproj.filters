@@ -121,6 +121,12 @@
     <Filter Include="Source Files\Input\Parser\Parser realizations\Self registration">
       <UniqueIdentifier>{6fa3f276-772b-4397-9b82-5c7763ab776e}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Source Files\Third-party\md4c">
+      <UniqueIdentifier>{601f6856-1d02-4920-b3df-02e824d95931}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\View\Presentator notes\Presentator realizations\Self registration">
+      <UniqueIdentifier>{cbd8bdad-b696-4d93-9db7-0429677154d0}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="src\main.cpp">
@@ -279,6 +285,12 @@
     <ClCompile Include="src\core\types\note_id.cpp">
       <Filter>Source Files\Core\Types domain</Filter>
     </ClCompile>
+    <ClCompile Include="src\third_party\md4c\md4c.c">
+      <Filter>Source Files\Third-party\md4c</Filter>
+    </ClCompile>
+    <ClCompile Include="src\view\presentator_note\presentator.cpp">
+      <Filter>Source Files\View\Presentator notes</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="src\view\output\android\android_graph_output.h">
@@ -298,9 +310,6 @@
     </ClInclude>
     <ClInclude Include="src\view\output\windows\windows_text_output.h">
       <Filter>Source Files\View\Output\Windows</Filter>
-    </ClInclude>
-    <ClInclude Include="src\view\presentator_node\presentator_interface.h">
-      <Filter>Source Files\View\Presentator notes</Filter>
     </ClInclude>
     <ClInclude Include="src\vaults\def_vaults_gateway.h">
       <Filter>Source Files\Vaults</Filter>
@@ -345,9 +354,6 @@
       <Filter>Source Files\Input\Controllers\Default input</Filter>
     </ClInclude>
     <ClInclude Include="src\input\parser\parser.h">
-      <Filter>Source Files\Input\Parser</Filter>
-    </ClInclude>
-    <ClInclude Include="src\input\parser\parser_interface.h">
       <Filter>Source Files\Input\Parser</Filter>
     </ClInclude>
     <ClInclude Include="src\core\graph_compiler\graph_compiler.h">
@@ -427,6 +433,27 @@
     </ClInclude>
     <ClInclude Include="src\input\parser\parser_realizations\self_registration\parsers_def.h">
       <Filter>Source Files\Input\Parser\Parser realizations\Self registration</Filter>
+    </ClInclude>
+    <ClInclude Include="src\third_party\md4c\md4c.h">
+      <Filter>Source Files\Third-party\md4c</Filter>
+    </ClInclude>
+    <ClInclude Include="src\view\presentator_note\presentator_realizations\self_registration\presentator_note_def.h">
+      <Filter>Source Files\View\Presentator notes\Presentator realizations\Self registration</Filter>
+    </ClInclude>
+    <ClInclude Include="src\view\presentator_note\presentator_realizations\self_registration\presentators_note_interface.h">
+      <Filter>Source Files\View\Presentator notes\Presentator realizations\Self registration</Filter>
+    </ClInclude>
+    <ClInclude Include="src\view\presentator_note\presentator_realizations\self_registration\presentators_note_pool.h">
+      <Filter>Source Files\View\Presentator notes\Presentator realizations\Self registration</Filter>
+    </ClInclude>
+    <ClInclude Include="src\view\presentator_note\presentator_realizations\self_registration\presentators_note_registry.h">
+      <Filter>Source Files\View\Presentator notes\Presentator realizations\Self registration</Filter>
+    </ClInclude>
+    <ClInclude Include="src\view\presentator_note\presentator.h">
+      <Filter>Source Files\View\Presentator notes</Filter>
+    </ClInclude>
+    <ClInclude Include="src\view\presentator_note\presentator_interface.h">
+      <Filter>Source Files\View\Presentator notes</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>
