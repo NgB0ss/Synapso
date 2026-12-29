@@ -1,6 +1,6 @@
 /* FILE:        parsers_interface.h
  * AUTHOR:      Ngbs
- * LAST UPDATE: 29.12.2026
+ * LAST UPDATE: 30.12.2026
  * PURPOSE:     Note application project.
  *              Input module.
  *              Parsers.
@@ -32,6 +32,11 @@ namespace input
        *   (ParsedCommand) Command that we parsed from THIS Action.
        */
       virtual ParsedCommand ParseCommand( const Action &Act ) = 0;
+
+      /* Virtual destructor 
+       * ARGUMENTS: None.
+       */
+      ~IParser( void ) = default;
     }; /* End of 'IParser' class */
   } /* End of 'parsers' namespace */
 } /* End of 'input' namespace */

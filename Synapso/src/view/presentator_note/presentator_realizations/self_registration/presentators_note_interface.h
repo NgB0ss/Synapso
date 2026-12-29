@@ -1,6 +1,6 @@
 /* FILE:        presentators_note_interface.h
  * AUTHOR:      Ngbs
- * LAST UPDATE: 28.12.2026
+ * LAST UPDATE: 30.12.2026
  * PURPOSE:     Note application project.
  *              View component.
  *              Presentators.
@@ -35,6 +35,11 @@ namespace view
       virtual NoteModel Presentation( const core::types::NoteId &Id )
       {
       } /* End of 'view::presentators::Presentation' function */
+
+      /* Virtual destructor 
+       * ARGUMENTS: None.
+       */
+      virtual ~IPresentator( void ) = default;
     }; /* End of 'IPresentator' class */
   } /* End of 'presentators' namespace */
 } /* End of 'view' namespace */

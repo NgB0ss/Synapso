@@ -1,6 +1,6 @@
 /* FILE:        types_interface.h
  * AUTHOR:      Ngbs
- * LAST UPDATE: 26.12.2026
+ * LAST UPDATE: 30.12.2026
  * PURPOSE:     Note application project.
  *              Type domain module.
  *              Types interface.
@@ -29,10 +29,12 @@ namespace core
        * RETURNS: 
        *   (Bool) Valid or not.
        */
-      virtual bool IsValid( void )
-      {
-        return true;
-      } /* End of 'types::ITypes::IsValid' function */
+      virtual bool IsValid( void ) = 0;
+
+      /* Virtual destructor 
+       * ARGUMENTS: None.
+       */
+      virtual ~ITypes( void ) = default;
     }; /* End of 'ITypes' class */
 
     // Interface to note creators
@@ -45,10 +47,7 @@ namespace core
        * RETRUNS:
        *   (std::unique_ptr<ITypes>) Pointer to base class of note types.
        */
-      virtual std::unique_ptr<ITypes> CreateNote( void )
-      {
-        return std::make_unique<ITypes>();
-      } /* End of 'types::ITypesCreators::CreateNote' function */
+      virtual std::unique_ptr<ITypes> CreateNote( void ) = 0;
 
       // We need here virtual destructor,
       // because all creators will be delete by base pointer in map
@@ -56,9 +55,7 @@ namespace core
       /* Virtual destructor of type ITypesCreators
        * ARGUMENTS: None.
        */
-      virtual ~ITypesCreators( void )
-      {
-      } /* End of 'types::ITypesCreators::~ITypesCreators' function */
+      virtual ~ITypesCreators( void ) = default;
     }; /* End of 'ITypesCreators' class */
   } /* End of 'types' namespace */
 } /* End of 'core' namespace */
