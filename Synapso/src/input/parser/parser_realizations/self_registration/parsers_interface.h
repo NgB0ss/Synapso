@@ -1,6 +1,6 @@
 /* FILE:        parsers_interface.h
  * AUTHOR:      Ngbs
- * LAST UPDATE: 28.12.2026
+ * LAST UPDATE: 29.12.2026
  * PURPOSE:     Note application project.
  *              Input module.
  *              Parsers.
@@ -13,7 +13,6 @@
 #define __parsers_interface_h_
 
 #include "parsers_def.h"
-#include "core/types/self_registration/types_def.h"
 
 // Main input namespace 
 namespace input
@@ -32,11 +31,7 @@ namespace input
        * RETURNS: 
        *   (ParsedCommand) Command that we parsed from THIS Action.
        */
-      virtual ParsedCommand ParseCommand( const Action &Act, 
-                                          const core::types::IdTypeNote &IdType = core::types::IdTypeNote::NoType )
-      {
-        return ParsedCommand();
-      } /* End of 'input::parsers::IParser::Parsing' function */
+      virtual ParsedCommand ParseCommand( const Action &Act ) = 0;
     }; /* End of 'IParser' class */
   } /* End of 'parsers' namespace */
 } /* End of 'input' namespace */

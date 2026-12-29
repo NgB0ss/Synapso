@@ -1,6 +1,6 @@
 /* FILE:        md_parser_realization.cpp
  * AUTHOR:      Ngbs
- * LAST UPDATE: 28.12.2026
+ * LAST UPDATE: 29.12.2026
  * PURPOSE:     Note application project.
  *              Input module.
  *              Parsers.
@@ -29,8 +29,7 @@ namespace input
        * RETURNS: 
        *   (ParsedCommand) Command that we parsed from THIS Action.
        */
-      ParsedCommand ParseCommand( const Action &Act, 
-                                  const core::types::IdTypeNote &IdType = core::types::IdTypeNote::NoType ) override
+      ParsedCommand ParseCommand( const Action &Act ) override
       {
 
         return ParsedCommand();

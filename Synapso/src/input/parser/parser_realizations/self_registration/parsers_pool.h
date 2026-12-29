@@ -60,6 +60,18 @@ namespace input
         IdToParser[TypeId] = std::move(Parser);
       } /* End of 'input::parsers::ParsersPool' function */
 
+      /* Function to get from pool parser 
+       * ARGUMENTS:
+       *   - Id of note type:
+       *       const core::types::IdNoteType &TypeId;
+       * RETURNS:
+       *   (IParser &) Parser function interface.
+       */
+      IParser& GetParserByIdType( const core::types::IdTypeNote &TypeId )
+      {
+        return *IdToParser.at(TypeId);
+      } /* End of 'input::parsers::GetParaserByIdType' function */
+
       /****** Delete each copy ctor ******/
       ParsersPool( const ParsersPool& ) = delete;
       ParsersPool( const ParsersPool&& ) = delete;

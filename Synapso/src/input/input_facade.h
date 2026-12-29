@@ -10,6 +10,8 @@
 #ifndef __input_facade_h_
 #define __input_facade_h_
 
+#include "parser/parser_realizations/self_registration/"
+
 namespace input
 {
   class Facade

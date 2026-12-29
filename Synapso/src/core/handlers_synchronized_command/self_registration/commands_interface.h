@@ -18,6 +18,10 @@ namespace core
   // Module namespace
   namespace handlers_sync_command
   {
+    // Interface of each command 
+    class ICommand
+    {
+    }; /* End of 'IAdapter' class */
   } /* End of 'handlers_sync_command' namespace */
 } /* End of 'core' namepsace */
 

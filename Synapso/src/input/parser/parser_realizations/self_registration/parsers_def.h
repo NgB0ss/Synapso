@@ -13,6 +13,7 @@
 #define __parsers_def_h_
 
 #include <string>
+#include "core/types/self_registration/types_def.h"
 
 namespace input
 {
@@ -22,6 +23,7 @@ namespace input
     struct Action
     {
       std::string Kind;  // Type of action that make user
+      core::types::IdTypeNote TypeId; // Id of type note to make action
       std::string Data;  // Data that we get from controller to provide this action
     }; /* End of 'Action' struct */
 
