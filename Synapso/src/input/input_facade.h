@@ -1,6 +1,6 @@
 /* FILE:        input_facade.h
  * AUTHOR:      Ngbs
- * LAST UPDATE: 26.12.2026
+ * LAST UPDATE: 29.12.2026
  * PURPOSE:     Note application project.
  *              Input module.
  *              Input facade.
@@ -10,7 +10,7 @@
 #ifndef __input_facade_h_
 #define __input_facade_h_
 
-#include "parser/parser_realizations/self_registration/"
+#include "parser/parser.h"
 
 namespace input
 {
