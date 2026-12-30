@@ -71,9 +71,9 @@ namespace core
 
       /****** Delete each copy ctor ******/
       TypesPool( const TypesPool& ) = delete;
-      TypesPool( const TypesPool&& ) = delete;
+      TypesPool( TypesPool&& ) = delete;
       TypesPool& operator=( const TypesPool& ) = delete;
-      TypesPool& operator=( const TypesPool&& ) = delete;
+      TypesPool& operator=( TypesPool&& ) = delete;
     }; /* End of 'TypesPool' class */
   } /* End of 'types' namespace */
 } /* End of 'core' namespace */

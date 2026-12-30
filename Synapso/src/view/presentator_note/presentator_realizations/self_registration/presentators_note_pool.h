@@ -63,9 +63,9 @@ namespace view
 
       /****** Delete each copy ctor ******/
       PresentatorsPool( const PresentatorsPool& ) = delete;
-      PresentatorsPool( const PresentatorsPool&& ) = delete;
+      PresentatorsPool( PresentatorsPool&& ) = delete;
       PresentatorsPool& operator=( const PresentatorsPool& ) = delete;
-      PresentatorsPool& operator=( const PresentatorsPool&& ) = delete;
+      PresentatorsPool& operator=( PresentatorsPool&& ) = delete;
     }; /* End of 'PresentatorsPool' function */
   } /* End of 'presentators' namespace */
 } /* End of 'view' namespace */

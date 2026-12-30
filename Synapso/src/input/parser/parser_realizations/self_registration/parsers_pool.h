@@ -74,9 +74,9 @@ namespace input
 
       /****** Delete each copy ctor ******/
       ParsersPool( const ParsersPool& ) = delete;
-      ParsersPool( const ParsersPool&& ) = delete;
+      ParsersPool( ParsersPool&& ) = delete;
       ParsersPool& operator=( const ParsersPool& ) = delete;
-      ParsersPool& operator=( const ParsersPool&& ) = delete;
+      ParsersPool& operator=( ParsersPool&& ) = delete;
 
     }; /* End of 'ParsersPool' class */
   } /* End of 'pasrers' namespace */

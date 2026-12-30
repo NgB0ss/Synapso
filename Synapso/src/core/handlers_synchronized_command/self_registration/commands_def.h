@@ -12,17 +12,19 @@
 #ifndef _command_def_h__
 #define _command_def_h__
 
+#include <string>
+
 // Main buisness logic namespace
 namespace core
 {
   // Module namespace
   namespace handlers_sync_command
   {
-    // Struct to translate information from cmd dispatcher to handlers (if it need)
-    struct CmdData
+    // Struct - wrapper, key to map pool
+    struct CommandId
     {
-      // Data of note
-    }; /* End of 'CmdData' function */
+      std::string Name;
+    }; /* End of 'CommandId' struct */
   } /* End of 'handlers_sync_command' namespace */
 } /* End of 'core' namepsace */
 

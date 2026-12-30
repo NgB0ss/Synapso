@@ -16,8 +16,9 @@
 void input::Facade::Deploy( void )
 {
   parsers::Action Act; // = controller(...);
+  parsers::Parser Parser;
 
-  parsers::Parser(Act);
+  Parser.Parsing(Act);
 
   // Call command dispatcher
 } /* End of '' function */
