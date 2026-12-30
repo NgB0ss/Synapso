@@ -1,6 +1,6 @@
 /* FILE:        commands_pool.h
  * AUTHOR:      Ngbs
- * LAST UPDATE: 29.12.2026
+ * LAST UPDATE: 31.12.2026
  * PURPOSE:     Note application project.
  *              Core.
  *              Handler sync command component.
@@ -61,6 +61,19 @@ namespace core
       {
         IdToCmd[IdCmd] = std::move(Command);
       } /* End of 'core::handlers_sync_command::AddNewCommand' function */
+
+      /* Function to get command from pool 
+       * ARGUMENTS:
+       *   - Command id to get command class:
+       *       const CommandId &IdCmd;
+       * RETRUNS:
+       *   (ICommand &) Reference to command class.
+       */
+      ICommand& GetCommandById( const CommandId &IdCmd )
+      {
+        // Maybe here need throw(err), if cmd is not find
+        return *IdToCmd.at(IdCmd);
+      } /* End of 'core::handlers_sync_command::GetCommandById' function */
 
       /****** Delete each copy ctor ******/
       CommandsPool( const CommandsPool& ) = delete;
