@@ -17,7 +17,6 @@
  */
 void app_layer::CommandDispatcher::Dispatch( const input::parsers::ParsedCommand &Cmd )
 {
-
 } /* End of 'app_layer::CommandDispatcher::Dispatch' function */
 
 /* END OF 'command_dispatcher.cpp' FILE */
