@@ -1,6 +1,6 @@
 /* FILE:        commands_interface.h
  * AUTHOR:      Ngbs
- * LAST UPDATE: 30.12.2026
+ * LAST UPDATE: 01.01.2027
  * PURPOSE:     Note application project.
  *              Core.
  *              Handler sync command component.
@@ -20,15 +20,6 @@ namespace core
   // Module namespace
   namespace handlers_sync_command
   {
-    // Base struct that will translate in ard's to ICommand
-    struct BaseCmdData
-    {
-      /* Virtual destructor 
-       * ARGUMENTS: None.
-       */
-      virtual ~BaseCmdData( void ) = default;
-    }; /* End of 'BaseCmdData' struct */
-
     // Interface of each command 
     class ICommand
     {
@@ -37,10 +28,10 @@ namespace core
       /* Virtual function to deploy some command
        * ARGUMENTS:
        *    - Base command data:
-       *        const BaseCmdData &Data;
+       *        const DefCmdData &Data;
        * RETURNS: None.
        */
-      virtual void DeployCommand( const BaseCmdData &Data ) = 0;
+      virtual void DeployCommand( const DefCmdData &Data ) = 0;
 
       /* Virtual destructor 
        * ARGUMENTS: None.

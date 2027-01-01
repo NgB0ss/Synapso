@@ -1,6 +1,6 @@
 /* FILE:        parsers_def.h
  * AUTHOR:      Ngbs
- * LAST UPDATE: 26.12.2026
+ * LAST UPDATE: 01.01.2027
  * PURPOSE:     Note application project.
  *              Input module.
  *              Parsers.
@@ -14,6 +14,7 @@
 
 #include <string>
 #include "core/types/self_registration/types_def.h"
+#include "core/handlers_synchronized_command/self_registration/commands_def.h"
 
 namespace input
 {
@@ -30,16 +31,16 @@ namespace input
     // Common types of command that can complete domain
     enum class KindCommand
     {
-      Note,   // Note command
-      Graph,  // Graph command
-      Vault   // Vault command
+      Sync,  // Sync command
+      ASync  // ASync events
     }; /* End of 'KindCommand' enum class */
 
     // Command that we get after parsing
     struct ParsedCommand
     {
-      KindCommand KindCmd;  // Kind of command that we parsed
-      // Data of note
+      std::string CmdName;         // Command name that will be deploy
+
+      core::handlers_sync_command::DefCmdData Data;      // Data of note
     }; /* End of 'ParsedCommand' struct */
   } /* End of 'parsers' namespace */
 } /* End of 'input' namespace */

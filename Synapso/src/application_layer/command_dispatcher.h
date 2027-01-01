@@ -1,6 +1,6 @@
 /* FILE:        command_dispatcher.h
  * AUTHOR:      Ngbs
- * LAST UPDATE: 29.12.2026
+ * LAST UPDATE: 01.01.2027
  * PURPOSE:     Note application project.
  *              Application layer module.
  *              Command dispatcher
@@ -11,9 +11,16 @@
 #define __command_dispatcher_h_
 
 #include "input/parser/parser.h"
+#include "core/handlers_synchronized_command/self_registration/commands_pool.h"
 
 namespace app_layer
 {
+  // App-layer data struct to translate it to handlers
+  struct DataCmd : core::handlers_sync_command::DefCmdData
+  {
+
+  }; /* End of 'DataCmd' struct */
+
   class CommandDispatcher
   {
   private:

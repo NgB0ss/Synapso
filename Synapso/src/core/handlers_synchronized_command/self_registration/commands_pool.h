@@ -1,6 +1,6 @@
 /* FILE:        commands_pool.h
  * AUTHOR:      Ngbs
- * LAST UPDATE: 31.12.2026
+ * LAST UPDATE: 01.01.2027
  * PURPOSE:     Note application project.
  *              Core.
  *              Handler sync command component.
@@ -74,6 +74,18 @@ namespace core
         // Maybe here need throw(err), if cmd is not find
         return *IdToCmd.at(IdCmd);
       } /* End of 'core::handlers_sync_command::GetCommandById' function */
+
+      /* Function to check is that command exist in pool or not
+       * ARGUMENTS:
+       *   - Command id to check is that exist:
+       *       cinst CommandId &IdCmd;
+       * RETURNS:
+       *   (bool) Is command exist or not.
+       */
+      bool Contains( const CommandId &IdCmd )
+      {
+        return IdToCmd.contains(IdCmd);
+      } /* End of 'core::handlers_sync_command::Contains' function */
 
       /****** Delete each copy ctor ******/
       CommandsPool( const CommandsPool& ) = delete;

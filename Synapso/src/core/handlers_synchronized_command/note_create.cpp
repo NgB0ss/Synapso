@@ -16,7 +16,7 @@ namespace core
   // Main module namespace 
   namespace handlers_sync_command
   {
-    struct NoteCreateData : BaseCmdData
+    struct NoteCreateData : DefCmdData
     {
     }; /* End of 'NoteCreateData' struct */
 
@@ -27,10 +27,10 @@ namespace core
       /* Virtual function to deploy some command
        * ARGUMENTS:
        *    - Base command data:
-       *        const BaseCmdData &Data;
+       *        const DefCmdData &Data;
        * RETURNS: None.
        */
-      void DeployCommand( const BaseCmdData &Data ) override
+      void DeployCommand( const DefCmdData &Data ) override
       {
       } /* End of 'core::handlers_sync_command::DeployCommand' function */
     }; /* End of 'CmdNoteCreate' class */
