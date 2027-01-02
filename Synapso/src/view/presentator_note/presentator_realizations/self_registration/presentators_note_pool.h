@@ -1,6 +1,6 @@
 /* FILE:        presentators_note_pool.h
  * AUTHOR:      Ngbs
- * LAST UPDATE: 28.12.2026
+ * LAST UPDATE: 02.01.2027
  * PURPOSE:     Note application project.
  *              View component.
  *              Presentators.
@@ -46,7 +46,7 @@ namespace view
       {
         static PresentatorsPool Pool;
         return Pool;
-      } /* End of 'view::presentators::Instanse' function */
+      } /* End of 'view::presentators::PresentatorsPool::Instanse' function */
 
       /* Function to add presentator to pool
        * ARGUMENTS:
@@ -59,7 +59,32 @@ namespace view
       void AddPresentator( const core::types::IdTypeNote &TypeId, std::unique_ptr<IPresentator> Presentator )
       {
         IdToPresentator[TypeId] = std::move(Presentator);
-      } /* End of 'view::presentators::AddPresentator' function */
+      } /* End of 'view::presentators::PresentatorsPool::AddPresentator' function */
+
+      /* Function to get presentator in user programm by type note id
+       * ARGUMENTS:
+       *   - Id of note type:
+       *       const core::types::IdTypeNote &TypeId;
+       * RETURNS:
+       *   (IPresentator &) Presentator reference to this type.
+       */
+      IPresentator& GetPresentatorByIdType( const core::types::IdTypeNote &TypeId )
+      {
+        return *IdToPresentator.at(TypeId);
+      } /* End of 'view::presentators::PresentatorsPool::GetPresentatorByIdType' function */
+
+      /* Function to check is that presentator exist in pool or not
+       * ARGUMENTS:
+       *   - Type id to check is that exist:
+       *       const core::types::IdTypeNote &IdCmd;
+       * RETURNS:
+       *   (bool) Is presentator exist or not.
+       */
+      bool Contains( const core::types::IdTypeNote &IdCmd )
+      {
+        return IdToPresentator.contains(IdCmd);
+      } /* End of 'input::parsers::PresentatorsPool::Contains' function */ 
+
 
       /****** Delete each copy ctor ******/
       PresentatorsPool( const PresentatorsPool& ) = delete;

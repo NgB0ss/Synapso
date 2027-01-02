@@ -1,6 +1,6 @@
 /* FILE:        note_create.cpp
  * AUTHOR:      Ngbs
- * LAST UPDATE: 26.12.2026
+ * LAST UPDATE: 02.01.2027
  * PURPOSE:     Note application project.
  *              Core.
  *              Handlers sync command.
@@ -16,13 +16,17 @@ namespace core
   // Main module namespace 
   namespace handlers_sync_command
   {
-    struct NoteCreateData : DefCmdData
-    {
-    }; /* End of 'NoteCreateData' struct */
-
     class CmdNoteCreate : ICommand
     {
     private:
+      struct DataNoteCreate
+      {
+      }; /* End of 'DataNoteCreate' struct */
+
+      DataNoteCreate ParseData( const DefCmdData &Data )
+      {
+      } /* End of 'core::handlers_sync_command::CmdNotCreate::ParseData' function */
+
     public:
       /* Virtual function to deploy some command
        * ARGUMENTS:
@@ -32,7 +36,10 @@ namespace core
        */
       void DeployCommand( const DefCmdData &Data ) override
       {
-      } /* End of 'core::handlers_sync_command::DeployCommand' function */
+        DataNoteCreate CmdData = ParseData(Data);
+
+        // Deploy command
+      } /* End of 'core::handlers_sync_command::CmdNoteCreate::DeployCommand' function */
     }; /* End of 'CmdNoteCreate' class */
   } /* End of 'handlers_sync_command' namespace */
 } /* End of 'core' namespace */

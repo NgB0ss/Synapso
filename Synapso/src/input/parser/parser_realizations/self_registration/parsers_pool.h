@@ -1,6 +1,6 @@
 /* FILE:        parsers_pool.h
  * AUTHOR:      Ngbs
- * LAST UPDATE: 26.12.2026
+ * LAST UPDATE: 02.01.2027
  * PURPOSE:     Note application project.
  *              Input module.
  *              Parsers.
@@ -45,7 +45,7 @@ namespace input
       {
         static ParsersPool Pool;
         return Pool;
-      } /* End of 'input::parsers::ParsersPool' function */
+      } /* End of 'input::parsers::ParsersPool::Instanse' function */
 
       /* Function to add parsers to pool 
        * ARGUMENTS: 
@@ -58,7 +58,7 @@ namespace input
       void AddParser( const core::types::IdTypeNote &TypeId, std::unique_ptr<IParser> Parser )
       {
         IdToParser[TypeId] = std::move(Parser);
-      } /* End of 'input::parsers::ParsersPool' function */
+      } /* End of 'input::parsers::ParsersPool::AddParser' function */
 
       /* Function to get from pool parser 
        * ARGUMENTS:
@@ -70,7 +70,19 @@ namespace input
       IParser& GetParserByIdType( const core::types::IdTypeNote &TypeId )
       {
         return *IdToParser.at(TypeId);
-      } /* End of 'input::parsers::GetParaserByIdType' function */
+      } /* End of 'input::parsers::ParsersPool::GetParaserByIdType' function */
+
+      /* Function to check is that parser exist in pool or not
+       * ARGUMENTS:
+       *   - Type id to check is that exist:
+       *       const core::types::IdTypeNote &IdCmd;
+       * RETURNS:
+       *   (bool) Is parser exist or not.
+       */
+      bool Contains( const core::types::IdTypeNote &IdCmd )
+      {
+        return IdToParser.contains(IdCmd);
+      } /* End of 'input::parsers::ParsersPool::Contains' function */ 
 
       /****** Delete each copy ctor ******/
       ParsersPool( const ParsersPool& ) = delete;

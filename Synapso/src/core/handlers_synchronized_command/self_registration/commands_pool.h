@@ -78,7 +78,7 @@ namespace core
       /* Function to check is that command exist in pool or not
        * ARGUMENTS:
        *   - Command id to check is that exist:
-       *       cinst CommandId &IdCmd;
+       *       const CommandId &IdCmd;
        * RETURNS:
        *   (bool) Is command exist or not.
        */
